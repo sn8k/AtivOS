@@ -1,0 +1,25 @@
+[Unit]
+Description=ATIV SmartPad - First Contact (experimental HID-17)
+After=systemd-udevd.service
+
+[Service]
+Type=simple
+User=root
+Group=root
+WorkingDirectory=/opt/ativ-smartpad
+ExecStartPre=/usr/sbin/modprobe uinput
+ExecStart=/usr/bin/python3 -B -u /opt/ativ-smartpad/hid17-supervisor.py --activate
+Restart=no
+KillSignal=SIGTERM
+TimeoutStopSec=15s
+UMask=0077
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/run/lock
+PrivateTmp=yes
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
