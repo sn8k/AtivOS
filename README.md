@@ -21,14 +21,17 @@ L'objectif est de prolonger la durée de vie de cette machine avec des solutions
 | Rétroéclairage, écran tactile, stylet, rotation, ZRAM | Fonctionnalités de base testées |
 | Veille S3 | Fonctionnelle lors de plusieurs essais ; fiabilité du dock à surveiller |
 | Turbo CPU / ACPI | Deux mécanismes identifiés ; contournement manuel validé ; patch noyau à compiler et tester |
-| SmartPad ELAN | Activation propriétaire découverte ; prototype userspace v0.2 validé sur matériel réel pour pointeur, clics, scrolling à deux doigts et drag à un/deux doigts |
-| Pincement / multitouch natif | Calibration HID-10 en cours ; pas encore fonctionnel |
+| SmartPad ELAN | Activation propriétaire découverte ; v0.2 souris virtuelle conservée en secours |
+| Pincement / multitouch natif | **ATIV SmartPad v0.3.0 — First Contact** : 11/11 tests matériels, reconnu par libinput et KDE ; stabilité prolongée à valider |
+| Intégration SmartPad | Activation autonome, veille et reconnexion à valider avant service permanent |
 | Mesa / accélération graphique | Stratégie de comparaison préparée ; builds expérimentaux non validés |
 | Environnement de compilation | VM Debian interrompue par un crash de l'invité ; diagnostic nécessaire |
 
 ## Documentation
 
-- [SmartPad ELAN 0740 : protocole, résultats et feuille de route](docs/elan-0740.md)
+- [SmartPad ELAN 0740 : protocole, résultats et feuille de route (HID-01 à HID-09)](docs/elan-0740.md)
+- [First Contact : validation HID-10 à HID-14](docs/hid11-hid14-validation.md)
+- [Code source de référence First Contact](tools/elan/hid11-smartpad-v03.py)
 - [Restauration et configuration matérielle](docs/hardware.md)
 - [CPU, ACPI et construction graphique](docs/cpu-mesa.md)
 
