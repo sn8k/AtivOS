@@ -19,19 +19,31 @@ L'objectif est de prolonger la durée de vie de cette machine avec des solutions
 |---|---|
 | Batterie et restauration générale | Batterie remplacée, système Linux opérationnel |
 | Rétroéclairage, écran tactile, stylet, rotation, ZRAM | Fonctionnalités de base testées |
-| Veille S3 | Fonctionnelle lors de plusieurs essais ; fiabilité du dock à surveiller |
+| Veille S3 | Fonctionnelle lors de plusieurs essais ; récupération SmartPad validée ; autres problèmes du dock à surveiller |
 | Turbo CPU / ACPI | Deux mécanismes identifiés ; contournement manuel validé ; patch noyau à compiler et tester |
-| SmartPad ELAN | Activation propriétaire découverte ; v0.2 souris virtuelle conservée en secours |
-| Pincement / multitouch natif | **ATIV SmartPad v0.3.0 — First Contact** : 11/11 tests matériels, reconnu par libinput et KDE ; stabilité prolongée à valider |
-| Intégration SmartPad | Activation autonome, veille et reconnexion à valider avant service permanent |
+| SmartPad ELAN | Activation propriétaire découverte et validée ; v0.2 souris virtuelle conservée en secours |
+| Pincement / multitouch natif | **ATIV SmartPad v0.3.0 — First Contact** : 11/11 tests matériels, reconnu par libinput et KDE |
+| Intégration SmartPad | **First Contact — Awakening** : hotplug, récupération S3, service systemd et démarrage automatique validés ; premier mouvement encore nécessaire |
 | Mesa / accélération graphique | Stratégie de comparaison préparée ; builds expérimentaux non validés |
 | Environnement de compilation | VM Debian interrompue par un crash de l'invité ; diagnostic nécessaire |
+
+## SmartPad — First Contact — Awakening
+
+Le décodeur v0.3.0 reste inchangé. Le deuxième jalon ajoute l'activation USB contrôlée (HID-15), la supervision du cycle de vie (HID-16 puis HID-17) et le service systemd (HID-18/19). Les quatre campagnes fonctionnelles totalisent 37/37 contrôles réussis, en plus de la validation de l'activation et du lancement au boot.
+
+[Documentation du jalon, empreintes et installation expérimentale](docs/awakening.md).
+
+L'activation sans interaction humaine, la stabilité prolongée, la géométrie exacte du capteur et les gestes à trois doigts restent à étudier. Le service peut être actif avant que le pavé virtuel soit prêt.
 
 ## Documentation
 
 - [SmartPad ELAN 0740 : protocole, résultats et feuille de route (HID-01 à HID-09)](docs/elan-0740.md)
 - [First Contact : validation HID-10 à HID-14](docs/hid11-hid14-validation.md)
+- [Awakening : validation HID-15 à HID-19](docs/awakening.md)
 - [Code source de référence First Contact](tools/elan/hid11-smartpad-v03.py)
+- [Activation USB](tools/elan/hid15-activate.py)
+- [Superviseur actuel](tools/elan/hid17-supervisor.py)
+- [Service systemd](tools/elan/ativ-smartpad.service)
 - [Restauration et configuration matérielle](docs/hardware.md)
 - [CPU, ACPI et construction graphique](docs/cpu-mesa.md)
 
