@@ -1,0 +1,45 @@
+# ATIV OS
+
+Projet expérimental de restauration, d'optimisation et de prise en charge Linux du Samsung ATIV Smart PC Pro XE700T1C, un convertible x86 de génération Ivy Bridge.
+
+L'objectif est de prolonger la durée de vie de cette machine avec des solutions reproductibles, et, lorsque les correctifs sont suffisamment validés, de préparer des contributions aux projets Linux concernés.
+
+**État au 10 décembre 2026 : recherche et développement.** Ce dépôt ne contient pas encore une distribution installable ni un pilote noyau ELAN finalisé.
+
+## Plateforme de référence
+
+- Samsung XE700T1C-A01FR, BIOS P06AAT.038.130219.dg.
+- Intel Core i5-3317U (2 cœurs, 4 threads), Intel HD Graphics 4000, 4 Go de RAM, SSD mSATA.
+- Debian 13 amd64, noyau 6.12.121+deb13-amd64, KDE Plasma 6.3.6 / Wayland.
+- Dock clavier / SmartPad ELAN USB 04f3:0740, révision 1.78.
+
+## Avancement
+
+| Chantier | État |
+|---|---|
+| Batterie et restauration générale | Batterie remplacée, système Linux opérationnel |
+| Rétroéclairage, écran tactile, stylet, rotation, ZRAM | Fonctionnalités de base testées |
+| Veille S3 | Fonctionnelle lors de plusieurs essais ; fiabilité du dock à surveiller |
+| Turbo CPU / ACPI | Deux mécanismes identifiés ; contournement manuel validé ; patch noyau à compiler et tester |
+| SmartPad ELAN | Activation propriétaire découverte ; prototype userspace v0.2 validé sur matériel réel pour pointeur, clics, scrolling à deux doigts et drag à un/deux doigts |
+| Pincement / multitouch natif | Calibration HID-10 en cours ; pas encore fonctionnel |
+| Mesa / accélération graphique | Stratégie de comparaison préparée ; builds expérimentaux non validés |
+| Environnement de compilation | VM Debian interrompue par un crash de l'invité ; diagnostic nécessaire |
+
+## Documentation
+
+- [SmartPad ELAN 0740 : protocole, résultats et feuille de route](docs/elan-0740.md)
+- [Restauration et configuration matérielle](docs/hardware.md)
+- [CPU, ACPI et construction graphique](docs/cpu-mesa.md)
+
+Les documents distinguent les mesures sur le matériel des hypothèses et des résultats de simulation. Une réussite ponctuelle n'est pas une garantie de compatibilité universelle.
+
+## Principes
+
+- Préserver les protections thermiques et un noyau de secours.
+- Ne pas installer de service automatique ni de correctif noyau non validé.
+- Isoler les expériences, documenter les échecs et prévoir une récupération.
+- Ne pas redistribuer les pilotes Windows propriétaires, les firmwares ni les archives de conversations privées.
+- Les prototypes ne doivent pas être considérés comme des pilotes de production.
+
+La licence des futurs composants originaux reste à définir par le mainteneur. Les composants tiers restent soumis à leurs licences respectives.
