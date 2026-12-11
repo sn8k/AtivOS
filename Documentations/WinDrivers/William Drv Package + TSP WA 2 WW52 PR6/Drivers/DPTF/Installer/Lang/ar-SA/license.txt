@@ -1,0 +1,139 @@
+
+اتفاق ترخيص برمجيات إنتل (توزيع OEM / IHV / ISV والمستخدم الفردي)
+
+هام – الرجاء القراءة قبل النسخ، التثبيت أو الاستخدام.
+لا تقم بتحميل هذا البرنامج أو أي مواد أخرى (إجمالاً "البرنامج") إلا بعد قراءة الشروط والمفاهيم التالية بعناية. تحميل أو استخدام هذا البرنامج يعني موافقتك على شروط هذا الاتفاق. إذا كنت لا ترغب في الموافقة، فلا تقم بتحميل أو استخدام البرنامج. 
+
+الرجاء كذلك ملاحظة:
+* إذا ما كنت مُصنّع أدوات أصلي (OEM) أو بائع أجهزة مستقل (IHV) أو بائع برامج مستقل (ISV)، فينطبق عليك اتفاق الترخيص هذا؛
+* إذا ما كنت مستخدم، فاستعرض أ فقط، فهي اتفاقية ترخيص برمجيات إنتل التي تنطبق عليك.
+
+مُصنّع أدوات أصلي (OEM) أو بائع أجهزة مستقل (IHV) أو بائع برامج مستقل (ISV):
+
+ترخيص. هذا البرنامج مرخص للاستخدام فقط بالاقتران بمنتجات مكونات إنتل. استخدام هذا البرنامج مع منتجات ليست مكونات إنتل غير مرخص به أدناه. بموجب شروط هذا الاتفاق، تضمن لك إنتل ترخيص مدفوع بالكامل، عالمي، غير قابل للنقل، غير حصري تحت حقوق ملكية إنتل إلى:
+	1) استخدام وتعديل ونسخ البرنامج داخلياً بغرض الصيانة أو التطوير الخاص بك؛ و
+	2) تعديل ونسخ وتوزيع البرنامج يتضمن أعمال مشتقة من البرنامج للمستخدمين الخاصين بك لكن تحت اتفاق الترخيص بالشروط على الأقل المقيد مثل الشروط المتضمنه في اتفاق ترخيص المستخدم النهائي الفردي الخاص بشركة إنتل والمرفق بالعرض أ؛ و
+	3) تعديل، نسخ وتوزيع توثيق المستخدم والذي قد يصاحب البرنامج لكن فقط برفقة البرنامج.
+
+إن لم تكن أنت المصنع النهائي أو مشتري برامج حاسب أو مبرمج يدمج البرامج، فيمكنك نقل نسخة من البرنامج متضمنه أعمال مشتقة من البرنامج (وما يتعلق بتوثيق المستخدم) للمتلقي ليتسخدمه بموجب شروط هذا الاتفاق، بشرط أن يوافق هذا المتلقي بالالتزام بالشروط المذكورة هنا. وإلا لا يجب أن تخصص أو ترخص من الباطن أو تُؤّجر أو بأي شكل آخر تقوم بنقل أو الكشف عن البرنامج لأي طرف ثالث. لا تقم بعكس- تجميع أو فك أو خلافه لعكس هندسة البرنامج.
+
+باستثناء ما تم ذكره في هذا الاتفاق، فليس هناك حق أو ترخيص مكفول لك مباشرة ولا ضمنياُ ولا بالإشارة ولا خلافه. سيكون الحق مكفول لشركة إنتل للتحقق أو تعيين محقق مستقل للتحقق من سجلاتك المتعلقة للتأكد من إذعانك وشروط ومفاهيم هذا الاتفاق.
+
+سرية. إذا ما رغبت في أن يقوم طرف ثالث اشتشاري أو مقاول من الباطن ("مقاول") بالعمل بالنيابة عنك والذي يتضمن الوصول أو استخدام البرنامج، فسوف تحصل على اتفاق سرية مكتوب من المقاول والذي سيحتوي على الشروط والإلزامات فيما يتماشى والوصول أو استخدام البرنامج بشكل ليس أقل إلزاماً من الشروط المعدة مسبقاً بهذا الاتفاق فيما عدا أي حقوق توزيع، أو استخدام لأي أغراض أخرى.
+بخلاف ذلك، لا يحق لك الكشف عن وجود شروط هذا الاتفاق أو استخدام اسم إنتل في أي منشورات أو إعلانات أو أي بلاغات بدون إذن كتابي مسبق من إنتل. ليس لك الحق في استخدام أي شعارات أو علامات مسجلة تخص شركة إنتل.
+
+ملكية البرنامج وحقوق الملكية. يبقى الحق الشرعي لجميع النسخ من حق إنتل أو مورديها. حقوق ملكية البرنامج محفوظة بواسطة قانون الولايات المتحدة والبلدان الأخرى، وشروط المعاهدة الدولية. لا يمكنك إزالة أي إشارات لحقوق الملكية بالبرنامج. يمكن لشركة إنتل إجراء أي تغيير للبرنامج أو لإحدى بنوده المشار إليها أدناه في أي وقت وبدون الإشارة إلى ذلك، لكنها غير ملزمة بدعم أو تحديث البرنامج. باستثناء ما إذا كان غير ذلك مُعلَن، فإن إنتل لا تضمن أي حقوق متضمنة أو معلنه تحت الماركات المسجلة أو حقوق الملكية أو براءات الاختراع الخاصة بشركة إنتل أو حقوق الملكية الفكرية الأخرى. يمكنك نقل البرنامج فقط في حالة ما إذا وافق المستلم الالتزام كلية بهذه الشروط مع الالتزام بعدم الاحتفاظ بأي نسخ للبرنامج.
+
+محدودية ترخيص الوسائط. إذا ما قامت إنتل بتوصيل البرنامج على وسيط مادي، فإن إنتل تكفل خلو الوسيط من أي خلل مادي لمدة تسعين (90) يوماً بعد أن تقوم إنتل بالتوصيل. في حالة وجود مثل هذا الخلل، فقم بإعادة الوسيط إلى إنتل للاستبدال أو مبادلة توصيل البرنامج، والاختيار راجع لشركة إنتل. 
+
+استبعاد تراخيص أخرى. باستثناء ما تم ذكره أعلاه، فالبرنامج مُجهز "كما هو" بدون أي ترخيص متضمن أو معلن من أي نوع، بما في ذلك تراخيص تجارية، أو عدم انتهاك أو ملائمة لغرض محدد. فشركة إنتل لا ترخص أو تدعي مسئوليتها لدقة استكمال أي معلومات أو نصوص أو رسومات أو وصلات أو أي بنود أخرى مُتَضمنة في البرنامج.
+
+
+محدودية المسئولية القانونية. لا شركة إنتل ولا أي من مموليها مسئولة بأي شكل من الأشكال عن أي تلفيات مهما كانت (بما في ذلك، أرباح مفقودة، انقطاع العمل أو معلومات ضائعة بأي شكل من الأشكال) تنتج عن استخدام أو عدم القدرة على استخدام البرنامج حتى وإن كانت إنتل قد تم إخطارها بإمكانية حدوث مثل هذه التلفيات. تستبعد أو تحد بعض السلطات من مسئولية التراخيص المتضمنه أو التلفيات العَرَضية أو الناتجة عن البرنامج، لذا فالمحدودية المذكورة هنا قد لا تنطبق عليك. كما قد يكون لك بعض الحقوق التي قد تختلف من سلطة إلى سلطة.
+
+إنهاء هذا الاتفاق. قد تنهي إنتل هذا الاتفاق في أي وقت إذا ما انتهكت أي من شروطها. عند الإنهاء، ستقوم على الفور بتدمير البرنامج أو إعادة كل نسخ البرنامج لشركة إنتل.
+
+قوانين تطبيقية. أي منازعات تنشأ تحت هذا الاتفاق سيتم البت فيها بواسطة قانون كاليفورنيا، إلا فيما يتعلق بنقاط الخلاف بين القوانين وميثاق الأمم المتحدة للعقود لبيع المنتجات. يمكنك تصدير البرنامج فيما لا يتعارض وقوانين وتنظيمات التصدير المطبقة. إنتل غير ملزمة بتطبيق أي اتفاقات أخرى إلا إذا كانت مكتوبة وموقعة من قِبَل ممثل لشركة إنتل.
+
+حقوق حصرية للحكومة. البرنامج مزود بـ "حقوق حصرية". استخدام أي نسخ أو انكشاف بواسطة الحكومة فهو عُرضة للقيود المذكورة في FAR52.227-14 و DFAR252.227-7013 et seq. أو ما تبعهم. استخدام هذا البرنامج بواسطة قوانين الحكومة المعروفة لحقوق ملكية إنتل المذكورة هنا. المتعاقد أو المُصنّع هو شركة إنتل، Intel Corporation, 2200 Mission College Blvd., Santa Clara, CA 95052.
+
+العرض "أ"
+اتفاق ترخيص برمجيات إنتل (نهائي، المستخدم الفردي)
+
+هام – الرجاء القراءة قبل النسخ، التثبيت أو الاستخدام.
+لا تقم بتحميل هذا البرنامج أو أي مواد أخرى (إجمالاً "البرنامج") إلا بعد قراءة الشروط والمفاهيم التالية بعناية. تحميل أو استخدام هذا البرنامج يعني موافقتك على شروط هذا الاتفاق. إذا كنت لا ترغب في الموافقة، فلا تقم بتحميل أو استخدام البرنامج. 
+
+ترخيص. يمكنك نسخ البرنامج إلى حاسب واحد لاستخدامك الشخصي غير التجاري، ويمكنك عمل نسخة احتياطية واحدة من هذا البرنامج، بالخضوع لهذه الشروط:
+1- هذا البرنامج مرخص للاستخدام فقط بالاقتران بمنتجات مكونات إنتل. استخدام هذا البرنامج مع منتجات ليست مكونات إنتل غير مرخص به أدناه.
+2- لا يمكنك نسخ أو تعديل أو إيجار أو بيع أو توزيع أو نقل أي جزء من البرنامج، إلا كما هو موضح بهذا الاتفاق، كما يجب الموافقة على منع النسخ غير المرخص لهذا البرنامج.
+3- لا يمكنك عكس هندسة أو فك تجميع أو فك تركيب البرنامج.
+4- لا يمكنك منح الترخيص من الباطن أو السماح باستخدام تلقائي للبرنامج بواسطة أكثر من مستخدم واحد.
+5- قد يحتوي البرنامج على برامج أو أملاك أخرى تخص موردين آخرين كطرف ثالث، والتي قد يتم تعريف بعضها أو التصريح به ضمنياً في ملف "license.txt" أو ملف أو نص آخرين.
+
+ملكية البرنامج وحقوق الملكية. يبقى الحق الشرعي لجميع النسخ من حق إنتل أو مورديها. حقوق ملكية البرنامج محفوظة بواسطة قانون الولايات المتحدة والبلدان الأخرى، وشروط المعاهدة الدولية. لا يمكنك إزالة أي إشارات لحقوق الملكية بالبرنامج. يمكن لشركة إنتل إجراء أي تغيير للبرنامج أو لإحدى بنوده المشار إليها أدناه في أي وقت وبدون الإشارة إلى ذلك، لكنها غير ملزمة بدعم أو تحديث البرنامج. باستثناء ما إذا كان غير ذلك مُعلَن، فإن إنتل لا تضمن أي حقوق متضمنة أو معلنه تحت الماركات المسجلة أو حقوق الملكية أو براءات الاختراع الخاصة بشركة إنتل أو حقوق الملكية الفكرية الأخرى. يمكنك نقل البرنامج فقط في حالة ما إذا وافق المستلم الالتزام كلية بهذه الشروط مع الالتزام بعدم الاحتفاظ بأي نسخ للبرنامج.
+
+محدودية ترخيص الوسائط. إذا ما قامت إنتل بتوصيل البرنامج على وسيط مادي، فإن إنتل تكفل خلو الوسيط من أي خلل مادي لمدة تسعين (90) يوماً بعد أن تقوم إنتل بالتوصيل. في حالة وجود مثل هذا الخلل، فقم بإعادة الوسيط إلى إنتل للاستبدال أو مبادلة توصيل البرنامج، والاختيار راجع لشركة إنتل. 
+
+استبعاد تراخيص أخرى. باستثناء ما تم ذكره أعلاه، فالبرنامج مُجهز "كما هو" بدون أي ترخيص متضمن أو معلن من أي نوع، بما في ذلك تراخيص تجارية، أو عدم انتهاك أو ملائمة لغرض محدد. فشركة إنتل لا ترخص أو تدعي مسئوليتها لدقة استكمال أي معلومات أو نصوص أو رسومات أو وصلات أو أي بنود أخرى مُتَضمنة في البرنامج.
+
+محدودية المسئولية القانونية. لا شركة إنتل ولا أي من مموليها مسئولة بأي شكل من الأشكال عن أي تلفيات مهما كانت (بما في ذلك، أرباح مفقودة، انقطاع العمل أو معلومات ضائعة بأي شكل من الأشكال) تنتج عن استخدام أو عدم القدرة على استخدام البرنامج حتى وإن كانت إنتل قد تم إخطارها بإمكانية حدوث مثل هذه التلفيات. تستبعد أو تحد بعض السلطات من مسئولية التراخيص المتضمنه أو التلفيات العَرَضية أو الناتجة عن البرنامج، لذا فالمحدودية المذكورة هنا قد لا تنطبق عليك. كما قد يكون لك بعض الحقوق التي قد تختلف من سلطة إلى سلطة.
+
+
+إنهاء هذا الاتفاق. قد تنهي إنتل هذا الاتفاق في أي وقت إذا ما انتهكت أي من شروطها. عند الإنهاء، ستقوم على الفور بتدمير البرنامج أو إعادة كل نسخ البرنامج لشركة إنتل.
+
+قوانين تطبيقية. أي منازعات تنشأ تحت هذا الاتفاق سيتم البت فيها بواسطة قانون كاليفورنيا، إلا فيما يتعلق بنقاط الخلاف بين القوانين وميثاق الأمم المتحدة للعقود لبيع المنتجات. يمكنك تصدير البرنامج فيما لا يتعارض وقوانين وتنظيمات التصدير المطبقة. إنتل غير ملزمة بتطبيق أي اتفاقات أخرى إلا إذا كانت مكتوبة وموقعة من قِبَل ممثل لشركة إنتل.
+
+حقوق حصرية للحكومة. البرنامج مزود بـ "حقوق حصرية". استخدام أي نسخ أو انكشاف بواسطة الحكومة فهو عُرضة للقيود المذكورة في FAR52.227-14 و DFAR252.227-7013 et seq. أو ما تبعهم. استخدام هذا البرنامج بواسطة قوانين الحكومة المعروفة لحقوق ملكية إنتل المذكورة هنا. المتعاقد أو المُصنّع هو شركة إنتل، Intel Corporation, 2200 Mission College Blvd., Santa Clara, CA 95052.
+
+اللغة؛ الترجمات.  إذا صاحبت النسخة الإنجليزية من هذه الاتفاقية أية نسخة أخرى مترجمة بأية لغة أخرى، فإن هذه النسخة المترجمة تقدم لغرض التيسير فقط، بينما تكون الغلبة للنسخة الإنجليزية.
+
+
+
+INTEL SOFTWARE LICENSE AGREEMENT (OEM / IHV / ISV Distribution & Single User)
+
+IMPORTANT - READ BEFORE COPYING, INSTALLING OR USING. 
+Do not use or load this software and any associated materials (collectively, the "Software") until you have carefully read the following terms and conditions. By loading or using the Software, you agree to the terms of this Agreement. If you do not wish to so agree, do not install or use the Software.
+
+Please Also Note:
+* If you are an Original Equipment Manufacturer (OEM), Independent Hardware Vendor (IHV), or Independent Software Vendor (ISV), this complete LICENSE AGREEMENT applies;
+* If you are an End-User, then only Exhibit A, the INTEL SOFTWARE LICENSE AGREEMENT, applies.
+
+For OEMs, IHVs, and ISVs:
+
+LICENSE. This Software is licensed for use only in conjunction with Intel component products.  Use of the Software in conjunction with non-Intel component products is not licensed hereunder. Subject to the terms of this Agreement, Intel grants to you a nonexclusive, nontransferable, worldwide, fully paid-up license under Intel's copyrights to:
+	a) use, modify and copy Software internally for your own development and maintenance purposes; and
+	b) modify, copy and distribute Software, including derivative works of the Software, to your end-users, but only under a license agreement with terms at least as restrictive as those contained in Intel's Final, Single User License Agreement, attached as Exhibit A; and
+	c) modify, copy and distribute the end-user documentation which may accompany the Software, but only in association with the Software.
+
+If you are not the final manufacturer or vendor of a computer system or software program incorporating the Software, then you may transfer a copy of the Software, including derivative works of the Software (and related end-user documentation) to your recipient for use in accordance with the terms of this Agreement, provided such recipient agrees to be fully bound by the terms hereof.  You shall not otherwise assign, sublicense, lease, or in any other way transfer or disclose Software to any third party. You shall not reverse- compile, disassemble or otherwise reverse-engineer the Software.
+
+Except as expressly stated in this Agreement, no license or right is granted to you directly or by implication, inducement, estoppel or otherwise.  Intel shall have the right to inspect or have an independent auditor inspect your relevant records to verify your compliance with the terms and conditions of this Agreement.
+
+CONFIDENTIALITY. If you wish to have a third party consultant or subcontractor ("Contractor") perform work on your behalf which involves access to or use of Software, you shall obtain a written confidentiality agreement from the Contractor which contains terms and obligations with respect to access to or use of Software no less restrictive than those set forth in this Agreement and excluding any distribution rights, and use for any other purpose.
+Otherwise, you shall not disclose the terms or existence of this Agreement or use Intel's name in any publications, advertisements, or other announcements without Intel's prior written consent.  You do not have any rights to use any Intel trademarks or logos.
+
+OWNERSHIP OF SOFTWARE AND COPYRIGHTS. Title to all copies of the Software remains with Intel or its suppliers. The Software is copyrighted and protected by the laws of the United States and other countries, and international treaty provisions. You may not remove any copyright notices from the Software. Intel may make changes to the Software, or to items referenced therein, at any time and without notice, but is not obligated to support or update the Software. Except as otherwise expressly provided, Intel grants no express or implied right under Intel patents, copyrights, trademarks, or other intellectual property rights. You may transfer the Software only if the recipient agrees to be fully bound by these terms and if you retain no copies of the Software.
+
+LIMITED MEDIA WARRANTY. If the Software has been delivered by Intel on physical media, Intel warrants the media to be free from material physical defects for a period of ninety (90) days after delivery by Intel. If such a defect is found, return the media to Intel for replacement or alternate delivery of the Software as Intel may select.
+
+EXCLUSION OF OTHER WARRANTIES. EXCEPT AS PROVIDED ABOVE, THE SOFTWARE IS PROVIDED "AS IS" WITHOUT ANY EXPRESS OR IMPLIED WARRANTY OF ANY KIND, INCLUDING WARRANTIES OF MERCHANTABILITY, NONINFRINGEMENT, OR FITNESS FOR A PARTICULAR PURPOSE.  Intel does not warrant or assume responsibility for the accuracy or completeness of any information, text, graphics, links or other items contained within the Software.
+
+LIMITATION OF LIABILITY. IN NO EVENT SHALL INTEL OR ITS SUPPLIERS BE LIABLE FOR ANY DAMAGES WHATSOEVER (INCLUDING, WITHOUT LIMITATION, LOST PROFITS, BUSINESS INTERRUPTION OR LOST INFORMATION) ARISING OUT OF THE USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF INTEL HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. SOME JURISDICTIONS PROHIBIT EXCLUSION OR LIMITATION OF LIABILITY FOR IMPLIED WARRANTIES OR CONSEQUENTIAL OR INCIDENTAL DAMAGES, SO THE ABOVE LIMITATION MAY NOT APPLY TO YOU. YOU MAY ALSO HAVE OTHER LEGAL RIGHTS THAT VARY FROM JURISDICTION TO JURISDICTION. 
+
+TERMINATION OF THIS AGREEMENT. Intel may terminate this Agreement at any time if you violate its terms. Upon termination, you will immediately destroy the Software or return all copies of the Software to Intel.
+ 
+APPLICABLE LAWS. Claims arising under this Agreement shall be governed by the laws of California, excluding its principles of conflict of laws and the United Nations Convention on Contracts for the Sale of Goods. You may not export the Software in violation of applicable export laws and regulations. Intel is not obligated under any other agreements unless they are in writing and signed by an authorized representative of Intel.
+
+GOVERNMENT RESTRICTED RIGHTS. The Software is provided with "RESTRICTED RIGHTS." Use, duplication, or disclosure by the Government is subject to restrictions as set forth in FAR52.227-14 and DFAR252.227-7013 et seq. or their successors. Use of the Software by the Government constitutes acknowledgment of Intel's proprietary rights therein. Contractor or Manufacturer is Intel Corporation, 2200 Mission College Blvd., Santa Clara, CA 95052.
+
+
+EXHIBIT "A" 
+INTEL SOFTWARE LICENSE AGREEMENT (Final, Single User)
+
+IMPORTANT - READ BEFORE COPYING, INSTALLING OR USING. 
+Do not use or load this software and any associated materials (collectively, the "Software") until you have carefully read the following terms and conditions. By loading or using the Software, you agree to the terms of this Agreement. If you do not wish to so agree, do not install or use the Software.
+
+LICENSE. You may copy the Software onto a single computer for your personal, noncommercial use, and you may make one back-up copy of the Software, subject to these conditions: 
+1. This Software is licensed for use only in conjunction with Intel component products.  Use of the Software in conjunction with non-Intel component products is not licensed hereunder. 
+2. You may not copy, modify, rent, sell, distribute or transfer any part of the Software except as provided in this Agreement, and you agree to prevent unauthorized copying of the Software.
+3. You may not reverse engineer, decompile, or disassemble the Software. 
+4. You may not sublicense or permit simultaneous use of the Software by more than one user.
+5. The Software may contain the software or other property of third party suppliers, some of which may be identified in, and licensed in accordance with, any enclosed "license.txt" file or other text or file. 
+
+OWNERSHIP OF SOFTWARE AND COPYRIGHTS. Title to all copies of the Software remains with Intel or its suppliers. The Software is copyrighted and protected by the laws of the United States and other countries, and international treaty provisions. You may not remove any copyright notices from the Software. Intel may make changes to the Software, or to items referenced therein, at any time without notice, but is not obligated to support or update the Software. Except as otherwise expressly provided, Intel grants no express or implied right under Intel patents, copyrights, trademarks, or other intellectual property rights. You may transfer the Software only if the recipient agrees to be fully bound by these terms and if you retain no copies of the Software.
+
+LIMITED MEDIA WARRANTY. If the Software has been delivered by Intel on physical media, Intel warrants the media to be free from material physical defects for a period of ninety (90) days after delivery by Intel. If such a defect is found, return the media to Intel for replacement or alternate delivery of the Software as Intel may select.
+
+EXCLUSION OF OTHER WARRANTIES EXCEPT AS PROVIDED ABOVE, THE SOFTWARE IS PROVIDED "AS IS" WITHOUT ANY EXPRESS OR IMPLIED WARRANTY OF ANY KIND INCLUDING WARRANTIES OF MERCHANTABILITY, NONINFRINGEMENT, OR FITNESS FOR A PARTICULAR PURPOSE.  Intel does not warrant or assume responsibility for the accuracy or completeness of any information, text, graphics, links or other items contained within the Software.
+
+LIMITATION OF LIABILITY.  IN NO EVENT SHALL INTEL OR ITS SUPPLIERS BE LIABLE FOR ANY DAMAGES WHATSOEVER (INCLUDING, WITHOUT LIMITATION, LOST PROFITS, BUSINESS INTERRUPTION, OR LOST INFORMATION) ARISING OUT OF THE USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF INTEL HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. SOME JURISDICTIONS PROHIBIT EXCLUSION OR LIMITATION OF LIABILITY FOR IMPLIED WARRANTIES OR CONSEQUENTIAL OR INCIDENTAL DAMAGES, SO THE ABOVE LIMITATION MAY NOT APPLY TO YOU. YOU MAY ALSO HAVE OTHER LEGAL RIGHTS THAT VARY FROM JURISDICTION TO JURISDICTION. 
+
+TERMINATION OF THIS AGREEMENT. Intel may terminate this Agreement at any time if you violate its terms. Upon termination, you will immediately destroy the Software or return all copies of the Software to Intel.
+ 
+APPLICABLE LAWS. Claims arising under this Agreement shall be governed by the laws of California, excluding its principles of conflict of laws and the United Nations Convention on Contracts for the Sale of Goods. You may not export the Software in violation of applicable export laws and regulations. Intel is not obligated under any other agreements unless they are in writing and signed by an authorized representative of Intel.
+
+GOVERNMENT RESTRICTED RIGHTS. The Software is provided with "RESTRICTED RIGHTS." Use, duplication, or disclosure by the Government is subject to restrictions as set forth in FAR52.227-14 and DFAR252.227-7013 et seq. or their successors. Use of the Software by the Government constitutes acknowledgment of Intel's proprietary rights therein. Contractor or Manufacturer is Intel Corporation, 2200 Mission College Blvd., Santa Clara, CA 95052.
+ 
+SLAOEMISV1/RBK/01-21-00
+
+

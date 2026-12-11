@@ -1,0 +1,5 @@
+ForSamsung 5.93.97.76 WHQL
+
+- nvram fixed 
+ . rssi_offset : 15
+ . country code change 

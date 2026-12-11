@@ -1,0 +1,136 @@
+LICENČNÁ ZMLUVA NA SOFTVÉR INTEL (OEM / IHV / ISV Distribúcia a jeden používateľ)
+
+DÔLEŽITÉ – PREČÍTAŤ PRED KOPÍROVANÍM, INŠTALÁCIOU ALEBO POUŽÍVANÍM. 
+Tento Softvér ani žiadne sprievodné materiály (spolu „Softvér“) nepoužívajte ani nezavádzajte, kým si pozorne neprečítate nasledujúce podmienky a požiadavky. Zavedením alebo používaním Softvéru sa zaväzujete rešpektovať pravidlá tejto zmluvy. Ak si neželáte takýto záväzok, neinštalujte ani nepoužívajte tento Softvér.
+
+Vezmite tiež na vedomie:
+* Ak ste výrobca originálnych zariadení (Original Equipment Manufacturer – OEM), nezávislý predajca hardvéru (Independent Hardware Vendor – IHV) alebo nezávislý predajca softvéru (Independent Software Vendor - ISV), uplatňuje sa táto úplná LICENČNÁ ZMLUVA,
+* Ak ste koncový používateľ, potom sa uplatňuje iba Predpis A, SOFTVÉROVÁ LICENČNÁ ZMLUVA SPOLOČNOSTI INTEL.
+
+Pre OEM, IHV a ISV:
+
+LICENCIA. Tento Softvér má licenciu iba na používanie v spojení s komponentmi značky Intel.  Používanie tohto Softvéru v spojení z komponentmi inými ako sú produkty značky Intel nie je podľa tohto dokumentu licencované. Na základe pravidiel tejto zmluvy spoločnosť Intel udeľuje nevýhradnú, neprenosnú, celosvetovú, plne platenú licenciu podľa autorských práv spoločnosti Intel na:
+	a) interné používanie, úpravu a kopírovanie Softvéru pre účely vášho vlastného vývoja a údržby a 
+	b) úpravu, kopírovanie a distribúciu Softvéru, vrátane čiastkových prác Softvéru pre koncových používateľov, avšak iba na základe licenčnej zmluvy s pravidlami minimálne rovnako obmedzujúcimi ako sú pravidlá uvedené v Konečnej licenčnej zmluve pre jedného používateľa spoločnosti Intel, ktorá je priložená ako Predpis A, a
+	c) úpravu, kopírovanie a distribúciu dokumentácie pre koncových používateľov, ktorá sa môže dodávať spolu so Softvérom, ale iba v spojitosti so Softvérom.
+
+Ak nie ste konečný výrobca alebo predajca počítačového systému alebo softvérového programu, ktorý obsahuje Softvér, potom môžete prenášať kópiu Softvéru, vrátane čiastkových prác Softvéru (a zodpovedajúcej používateľskej dokumentácie) svojim príjemcom na používanie v súlade s pravidlami tento zmluvy, za predpokladu, že sa daný príjemca zaväzuje byť plne viazaný podmienkami uvedenými v tomto dokumente.   Žiadnymi iným spôsobom nebudete prideľovať, sublicencovať, prenajímať alebo iným spôsobom prevádzať alebo sprístupňovať Softvér žiadnej tretej strane. Nebudete spätne kompilovať, rozoberať alebo iným spôsobom Softvér spätne upravovať.
+
+Okrem prípadov výslovne uvedených v tejto zmluve sa vám neposkytuje žiadna licencia ani právo, a to priame ani odvodené, za úplatu, uplatnením žaloby ani iným spôsobom.  Spoločnosť Intel má právo vykonať inšpekciu alebo požiadať nezávislého audítora o vykonanie inšpekcie vašich relevantných záznamov pre účely overenia, či konáte v súlade s podmienkami a požiadavkami tejto zmluvy.
+
+DÔVERNOSŤ. Ak chcete, aby konzultant alebo subdodávateľ tretej strany (ďalej len „Dodávateľ“) vykonal práce vo vašom mene, ktoré zahrňujú prístup k Softvéru alebo jeho používanie, musíte od dodávateľa obdržať písomnú zmluvu o zachovaní dôvernosti, ktorá obsahuje podmienky a záväzky s ohľadom na prístup k Softvéru alebo na jeho používanie, ktoré nie sú menej obmedzujúce ako podmienky uvedené v tejto zmluve a vylučuje akékoľvek distribučné práva a používanie pre akékoľvek ďalšie účely.
+V opačnom prípade nesmiete sprístupniť podmienky alebo existenciu tejto zmluvy alebo používať názov spoločnosti Intel v akejkoľvek publikácii, reklame alebo iných oznámeniach bez predošlého písomného súhlasu spoločnosti Intel.  Nemáte žiadne právny nárok na to, aby ste používali ochranné známky alebo logá spoločnosti Intel.
+
+VLASTNÍCTVO SOFTVÉRU A AUTORSKÉ PRÁVA. Nárok na všetky kópie Softvéru zostáva spoločnosti Intel alebo jej dodávateľom. Softvér podlieha autorským právam a je chránený zákonmi Spojených štátov amerických a iných krajín, ako aj ustanoveniami medzinárodných zmlúv. Zo Softvéru nesmiete odstrániť žiadne upozornenie o autorských právach. Spoločnosť Intel môže vykonať zmeny Softvéru alebo položiek, ktoré sú odkazované v tomto dokumente, a to kedykoľvek bez predošlého upozornenia, ale nie je povinná vykonávať podporu ani aktualizácie Softvéru. Okrem vyslovene uvedených prípadov neposkytuje spoločnosť Intel žiadne výslovné alebo odvodené práva na základe patentových práv, autorských práv, práv týkajúcich sa ochranných značiek alebo iných práv duševného vlastníctva spoločnosti Intel. Softvér môžete prenášať, iba ak sa príjemca zaväzuje byť plne viazaný týmito podmienkami, a ak si neponecháte žiadne kópie Softvéru.
+
+OBMEDZENÁ ZÁRUKA NA MÉDIUM. Ak spoločnosť Intel dodala Softvér na fyzickom médiu, spoločnosť Intel zaručuje, že médium nemá žiadne fyzické poruchy po dobu 90 (deväťdesiat) dní po doručení od spoločnosti Intel. Ak sa takáto porucha vyskytne, vráťte médium spoločnosti Intel na výmenu alebo na alternatívne doručenie Softvéru podľa rozhodnutia spoločnosti Intel.
+
+VYLÚČENIE OSTATNÝCH ZÁRUK. OKREM PRÍPADOV UVEDENÝCH VYŠŠIE SA SOFTVÉR POSKYTUJE VO FORME „TAK AKO JE“, BEZ AKEJKOĽVEK VÝSLOVNEJ ALEBO ODVODENEJ ZÁRUKY AKÉHOKOĽVEK DRUHU, VRÁTANE ZÁRUK OBCHODOVATEĽNOSTI, DODRŽIAVANIA PREDPISOV ALEBO VHODNOSTI NA URČITÝ ÚČEL.  Spoločnosť Intel nezaručuje ani nepreberá zodpovednosť za presnosť a úplnosť akýchkoľvek informácií, textu, grafiky, liniek alebo iných položiek, ktoré sú zahrnuté v Softvéri.
+
+OBMEDZENIE ZODPOVEDNOSTI. V ŽIADNOM PRÍPADE SPOLOČNOSŤ INTEL A JEJ DODÁVATELIA NIE SÚ ZODPOVEDNÍ ZA AKÉKOĽVEK POŠKODENIA (VRÁTANE A BEZ OBMEDZENIA, UŠLÉHO ZISKU, PRERUŠENIE PODNIKANIA ALEBO STRATY INFORMÁCIÍ), KTORÉ VYVSTÁVAJÚ Z POUŽÍVANIA ALEBO Z NEMOŽNOSTI POUŽÍVAŤ SOFTVÉR, DOKONCA AJ V PRÍPADE, ŽE SPOLOČNOSŤ INTEL BOLA UPOZORNENÁ NA MOŽNOSŤ TAKÝCHTO ŠKÔD. NIEKTORÉ JURISDIKCIE ZAKAZUJÚ VYLÚČENIE ALEBO OBMEDZENIE ZODPOVEDNOSTI ZA ODVODENÉ ZÁRUKY ALEBO ZA NÁSLEDNE A NÁHODNÉ ŠKODY, TAKŽE VYŠŠIE UVEDENÉ OBMEDZENIA SA NA VÁS NEMUSIA VZŤAHOVAŤ. MÔŽETE TAKTIEŽ MAŤ INÉ ZÁKONNÉ PRÁVA, KTORÉ SA LÍŠIA PODĽA JURISDIKCIE. 
+
+VYPOVEDANIE TEJTO ZMLUVY. Spoločnosť Intel môže kedykoľvek vypovedať túto zmluvu, ak porušíte jej podmienky. Po vypovedaní zmluvy bezodkladne zničíte Softvér alebo vrátite všetky kópie Softvéru spoločnosti Intel.
+ 
+PRÍSLUŠNÉ ZÁKONY. Nároky vyvstávajúce z tejto zmluvy sa riadia zákonmi štátu Kalifornia, s vynechaním ich princípov konfliktu právnych noriem a konvenciou OSN o predajných zmluvách. Softvér nesmiete exportovať, ak to nie je v súlade s príslušnými zákonmi a nariadeniami o exporte. Spoločnosť Intel nie je zaviazaná žiadnymi inými zmluvami, pokiaľ nie sú v písomnej forme a podpísané autorizovaným predstaviteľom spoločnosti Intel.
+
+OBMEDZENÉ PRÁVA PRE VLÁDNE INŠTITÚCIE. Softvér sa poskytuje s „OBMEDZENÝMI PRÁVAMI“. Používanie, duplikácia alebo sprístupnenie vládnymi inštitúciami podlieha obmedzeniam, ako je to uvedené v normách FAR52.227-14 a DFAR252.227-7013 et seq. alebo v predpisoch, ktoré po nich nasledujú. Používanie Softvéru vládnymi inštitúciami ustanovuje potvrdenie majetkových práv spoločnosti Intel uvedených v tomto dokumente. Zmluvná strana alebo výrobca je spoločnosť Intel Corporation, 2200 Mission College Blvd., Santa Clara, CA 95052.
+
+
+PREDPIS „A“
+LICENČNÁ ZMLUVA NA SOFTVÉR SPOLOČNOSTI INTEL (konečná, jeden používateľ)
+
+DÔLEŽITÉ – PREČÍTAŤ PRED KOPÍROVANÍM, INŠTALÁCIOU ALEBO POUŽÍVANÍM. 
+Tento Softvér ani žiadne sprievodné materiály (spolu „Softvér“) nepoužívajte ani nezavádzajte, kým si pozorne neprečítate nasledujúce podmienky a požiadavky. Zavedením alebo používaním Softvéru sa zaväzujete rešpektovať pravidlá tejto zmluvy. Ak si neželáte takýto záväzok, neinštalujte ani nepoužívajte tento Softvér.
+
+LICENCIA. Softvér môžete kopírovať na jeden počítač pre osobné a nekomerčné používanie a môžete vykonať jednu záložnú kópiu Softvéru na základe týchto podmienok: 
+1. Tento Softvér má licenciu iba na používanie v spojení s komponentmi značky Intel.  Používanie tohto Softvéru v spojení z komponentmi inými ako sú produkty značky Intel nie je podľa tohto dokumentu licencované. 
+2. Nesmiete kopírovať, upravovať, prenajímať, predávať, distribuovať ani prenášať žiadnu súčasť Softvéru, okrem prípadov uvedených v tejto zmluve a zaväzujete sa zabrániť neoprávnenému kopírovaniu tohto Softvéru.
+3. Softvér nesmiete spätne upravovať, dekompilovať ani rozdeľovať. 
+4. Nesmiete poskytovať sublicencie ani povoliť simultánne používanie Softvéru viac ako jedným používateľom.
+5. Softvér môže obsahovať programy alebo iné vlastníctvo tretích dodávateľov, pričom niektorí z nich môžu byť identifikovaní a licencovaní v súlade s priloženým súborom „license.txt“ alebo podľa iného textu alebo súboru. 
+
+VLASTNÍCTVO SOFTVÉRU A AUTORSKÉ PRÁVA. Nárok na všetky kópie Softvéru zostáva spoločnosti Intel alebo jej dodávateľom. Softvér podlieha autorským právam a je chránený zákonmi Spojených štátov amerických a iných krajín, ako aj ustanoveniami medzinárodných zmlúv. Zo Softvéru nesmiete odstrániť žiadne upozornenie o autorských právach. Spoločnosť Intel môže vykonať zmeny Softvéru alebo položiek, ktoré sú odkazované v tomto dokumente a to kedykoľvek bez predošlého upozornenia, ale nie je povinná vykonávať podporu ani aktualizácie Softvéru. Okrem vyslovene uvedených prípadov neposkytuje spoločnosť Intel žiadne výslovné alebo odvodené práva na základe patentových práv, autorských práv, práv týkajúcich sa ochranných značiek alebo iných práv duševného vlastníctva spoločnosti Intel. Softvér môžete prenášať, iba ak sa príjemca zaväzuje byť plne viazaný týmito podmienkami, a ak si neponecháte žiadne kópie Softvéru.
+
+OBMEDZENÁ ZÁRUKA NA MÉDIUM. Ak spoločnosť Intel dodala Softvér na fyzickom médiu, spoločnosť Intel zaručuje, že médium nemá žiadne fyzické poruchy po dobu 90 (deväťdesiat) dní po doručení od spoločnosti Intel. Ak sa takáto porucha vyskytne, vráťte médium spoločnosti Intel na výmenu alebo na alternatívne doručenie Softvéru podľa rozhodnutia spoločnosti Intel.
+
+VYLÚČENIE OSTATNÝCH ZÁRUK. OKREM PRÍPADOV UVEDENÝCH VYŠŠIE SA SOFTVÉR POSKYTUJE VO FORME „TAK AKO JE“, BEZ AKEJKOĽVEK VÝSLOVNEJ ALEBO ODVODENEJ ZÁRUKY AKÉHOKOĽVEK DRUHU, VRÁTANE ZÁRUK OBCHODOVATEĽNOSTI, DODRŽIAVANIA PREDPISOV ALEBO VHODNOSTI NA URČITÝ ÚČEL.  Spoločnosť Intel nezaručuje ani nepreberá zodpovednosť za presnosť a úplnosť akýchkoľvek informácií, textu, grafiky, liniek alebo iných položiek, ktoré sú zahrnuté v Softvéri.
+
+OBMEDZENIE ZODPOVEDNOSTI.  V ŽIADNOM PRÍPADE SPOLOČNOSŤ INTEL A JEJ DODÁVATELIA NIE SÚ ZODPOVEDNÍ ZA AKÉKOĽVEK POŠKODENIA (VRÁTANE A BEZ OBMEDZENIA, UŠLÉHO ZISKU, PRERUŠENIE PODNIKANIA ALEBO STRATY INFORMÁCIÍ), KTORÉ VYVSTÁVAJÚ Z POUŽÍVANIA ALEBO Z NEMOŽNOSTI POUŽÍVAŤ SOFTVÉR, DOKONCA AJ V PRÍPADE, ŽE SPOLOČNOSŤ INTEL BOLA UPOZORNENÁ NA MOŽNOSŤ TAKÝCHTO ŠKÔD. NIEKTORÉ JURISDIKCIE ZAKAZUJÚ VYLÚČENIE ALEBO OBMEDZENIE ZODPOVEDNOSTI ZA ODVODENÉ ZÁRUKY ALEBO ZA NÁSLEDNE A NÁHODNÉ ŠKODY, TAKŽE VYŠŠIE UVEDENÉ OBMEDZENIA SA NA VÁS NEMUSIA VZŤAHOVAŤ. MÔŽETE TAKTIEŽ MAŤ INÉ ZÁKONNÉ PRÁVA, KTORÉ SA LÍŠIA PODĽA JURISDIKCIE. 
+
+VYPOVEDANIE TEJTO ZMLUVY. Spoločnosť Intel môže kedykoľvek vypovedať túto zmluvu, ak porušíte jej podmienky. Po vypovedaní zmluvy bezodkladne zničíte Softvér alebo vrátite všetky kópie Softvéru spoločnosti Intel.
+ 
+PRÍSLUŠNÉ ZÁKONY. Nároky vyvstávajúce z tejto zmluvy sa riadia zákonmi štátu Kalifornia, s vynechaním ich princípov konfliktu právnych noriem a konvenciou OSN o predajných zmluvách. Softvér nesmiete exportovať, ak to nie je v súlade s príslušnými zákonmi a nariadeniami o exporte. Spoločnosť Intel nie je zaviazaná žiadnymi inými zmluvami, pokiaľ nie sú v písomnej forme a podpísané autorizovaným predstaviteľom spoločnosti Intel.
+
+OBMEDZENÉ PRÁVA PRE VLÁDNE INŠTITÚCIE. Softvér sa poskytuje s „OBMEDZENÝMI PRÁVAMI“. Používanie, duplikácia alebo sprístupnenie vládnymi inštitúciami podlieha obmedzeniam, ako je to uvedené v normách FAR52.227-14 a DFAR252.227-7013 et seq. alebo v predpisoch, ktoré po nich nasledujú. Používanie Softvéru vládnymi inštitúciami ustanovuje potvrdenie majetkových práv spoločnosti Intel uvedených v tomto dokumente. Zmluvná strana alebo výrobca je spoločnosť Intel Corporation, 2200 Mission College Blvd., Santa Clara, CA 95052.
+ 
+SLAOEMISV1/RBK/01-21-00
+
+JAZYK A PREKLADY.  V prípade, že anglická verzia tejto zmluvy sa dodáva spolu s ľubovoľnou inou verziou preloženou do ľubovoľného cudzieho jazyka, takáto preložená verzia sa poskytuje iba pre informatívne účely a záväzná je anglická jazyková verzia.
+
+
+INTEL SOFTWARE LICENSE AGREEMENT (OEM / IHV / ISV Distribution & Single User)
+
+IMPORTANT - READ BEFORE COPYING, INSTALLING OR USING. 
+Do not use or load this software and any associated materials (collectively, the "Software") until you have carefully read the following terms and conditions. By loading or using the Software, you agree to the terms of this Agreement. If you do not wish to so agree, do not install or use the Software.
+
+Please Also Note:
+* If you are an Original Equipment Manufacturer (OEM), Independent Hardware Vendor (IHV), or Independent Software Vendor (ISV), this complete LICENSE AGREEMENT applies;
+* If you are an End-User, then only Exhibit A, the INTEL SOFTWARE LICENSE AGREEMENT, applies.
+
+For OEMs, IHVs, and ISVs:
+
+LICENSE. This Software is licensed for use only in conjunction with Intel component products.  Use of the Software in conjunction with non-Intel component products is not licensed hereunder. Subject to the terms of this Agreement, Intel grants to you a nonexclusive, nontransferable, worldwide, fully paid-up license under Intel's copyrights to:
+	a) use, modify and copy Software internally for your own development and maintenance purposes; and
+	b) modify, copy and distribute Software, including derivative works of the Software, to your end-users, but only under a license agreement with terms at least as restrictive as those contained in Intel's Final, Single User License Agreement, attached as Exhibit A; and
+	c) modify, copy and distribute the end-user documentation which may accompany the Software, but only in association with the Software.
+
+If you are not the final manufacturer or vendor of a computer system or software program incorporating the Software, then you may transfer a copy of the Software, including derivative works of the Software (and related end-user documentation) to your recipient for use in accordance with the terms of this Agreement, provided such recipient agrees to be fully bound by the terms hereof.  You shall not otherwise assign, sublicense, lease, or in any other way transfer or disclose Software to any third party. You shall not reverse- compile, disassemble or otherwise reverse-engineer the Software.
+
+Except as expressly stated in this Agreement, no license or right is granted to you directly or by implication, inducement, estoppel or otherwise.  Intel shall have the right to inspect or have an independent auditor inspect your relevant records to verify your compliance with the terms and conditions of this Agreement.
+
+CONFIDENTIALITY. If you wish to have a third party consultant or subcontractor ("Contractor") perform work on your behalf which involves access to or use of Software, you shall obtain a written confidentiality agreement from the Contractor which contains terms and obligations with respect to access to or use of Software no less restrictive than those set forth in this Agreement and excluding any distribution rights, and use for any other purpose.
+Otherwise, you shall not disclose the terms or existence of this Agreement or use Intel's name in any publications, advertisements, or other announcements without Intel's prior written consent.  You do not have any rights to use any Intel trademarks or logos.
+
+OWNERSHIP OF SOFTWARE AND COPYRIGHTS. Title to all copies of the Software remains with Intel or its suppliers. The Software is copyrighted and protected by the laws of the United States and other countries, and international treaty provisions. You may not remove any copyright notices from the Software. Intel may make changes to the Software, or to items referenced therein, at any time and without notice, but is not obligated to support or update the Software. Except as otherwise expressly provided, Intel grants no express or implied right under Intel patents, copyrights, trademarks, or other intellectual property rights. You may transfer the Software only if the recipient agrees to be fully bound by these terms and if you retain no copies of the Software.
+
+LIMITED MEDIA WARRANTY. If the Software has been delivered by Intel on physical media, Intel warrants the media to be free from material physical defects for a period of ninety (90) days after delivery by Intel. If such a defect is found, return the media to Intel for replacement or alternate delivery of the Software as Intel may select.
+
+EXCLUSION OF OTHER WARRANTIES. EXCEPT AS PROVIDED ABOVE, THE SOFTWARE IS PROVIDED "AS IS" WITHOUT ANY EXPRESS OR IMPLIED WARRANTY OF ANY KIND, INCLUDING WARRANTIES OF MERCHANTABILITY, NONINFRINGEMENT, OR FITNESS FOR A PARTICULAR PURPOSE.  Intel does not warrant or assume responsibility for the accuracy or completeness of any information, text, graphics, links or other items contained within the Software.
+
+LIMITATION OF LIABILITY. IN NO EVENT SHALL INTEL OR ITS SUPPLIERS BE LIABLE FOR ANY DAMAGES WHATSOEVER (INCLUDING, WITHOUT LIMITATION, LOST PROFITS, BUSINESS INTERRUPTION OR LOST INFORMATION) ARISING OUT OF THE USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF INTEL HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. SOME JURISDICTIONS PROHIBIT EXCLUSION OR LIMITATION OF LIABILITY FOR IMPLIED WARRANTIES OR CONSEQUENTIAL OR INCIDENTAL DAMAGES, SO THE ABOVE LIMITATION MAY NOT APPLY TO YOU. YOU MAY ALSO HAVE OTHER LEGAL RIGHTS THAT VARY FROM JURISDICTION TO JURISDICTION. 
+
+TERMINATION OF THIS AGREEMENT. Intel may terminate this Agreement at any time if you violate its terms. Upon termination, you will immediately destroy the Software or return all copies of the Software to Intel.
+ 
+APPLICABLE LAWS. Claims arising under this Agreement shall be governed by the laws of California, excluding its principles of conflict of laws and the United Nations Convention on Contracts for the Sale of Goods. You may not export the Software in violation of applicable export laws and regulations. Intel is not obligated under any other agreements unless they are in writing and signed by an authorized representative of Intel.
+
+GOVERNMENT RESTRICTED RIGHTS. The Software is provided with "RESTRICTED RIGHTS." Use, duplication, or disclosure by the Government is subject to restrictions as set forth in FAR52.227-14 and DFAR252.227-7013 et seq. or their successors. Use of the Software by the Government constitutes acknowledgment of Intel's proprietary rights therein. Contractor or Manufacturer is Intel Corporation, 2200 Mission College Blvd., Santa Clara, CA 95052.
+
+
+EXHIBIT "A" 
+INTEL SOFTWARE LICENSE AGREEMENT (Final, Single User)
+
+IMPORTANT - READ BEFORE COPYING, INSTALLING OR USING. 
+Do not use or load this software and any associated materials (collectively, the "Software") until you have carefully read the following terms and conditions. By loading or using the Software, you agree to the terms of this Agreement. If you do not wish to so agree, do not install or use the Software.
+
+LICENSE. You may copy the Software onto a single computer for your personal, noncommercial use, and you may make one back-up copy of the Software, subject to these conditions: 
+1. This Software is licensed for use only in conjunction with Intel component products.  Use of the Software in conjunction with non-Intel component products is not licensed hereunder. 
+2. You may not copy, modify, rent, sell, distribute or transfer any part of the Software except as provided in this Agreement, and you agree to prevent unauthorized copying of the Software.
+3. You may not reverse engineer, decompile, or disassemble the Software. 
+4. You may not sublicense or permit simultaneous use of the Software by more than one user.
+5. The Software may contain the software or other property of third party suppliers, some of which may be identified in, and licensed in accordance with, any enclosed "license.txt" file or other text or file. 
+
+OWNERSHIP OF SOFTWARE AND COPYRIGHTS. Title to all copies of the Software remains with Intel or its suppliers. The Software is copyrighted and protected by the laws of the United States and other countries, and international treaty provisions. You may not remove any copyright notices from the Software. Intel may make changes to the Software, or to items referenced therein, at any time without notice, but is not obligated to support or update the Software. Except as otherwise expressly provided, Intel grants no express or implied right under Intel patents, copyrights, trademarks, or other intellectual property rights. You may transfer the Software only if the recipient agrees to be fully bound by these terms and if you retain no copies of the Software.
+
+LIMITED MEDIA WARRANTY. If the Software has been delivered by Intel on physical media, Intel warrants the media to be free from material physical defects for a period of ninety (90) days after delivery by Intel. If such a defect is found, return the media to Intel for replacement or alternate delivery of the Software as Intel may select.
+
+EXCLUSION OF OTHER WARRANTIES EXCEPT AS PROVIDED ABOVE, THE SOFTWARE IS PROVIDED "AS IS" WITHOUT ANY EXPRESS OR IMPLIED WARRANTY OF ANY KIND INCLUDING WARRANTIES OF MERCHANTABILITY, NONINFRINGEMENT, OR FITNESS FOR A PARTICULAR PURPOSE.  Intel does not warrant or assume responsibility for the accuracy or completeness of any information, text, graphics, links or other items contained within the Software.
+
+LIMITATION OF LIABILITY.  IN NO EVENT SHALL INTEL OR ITS SUPPLIERS BE LIABLE FOR ANY DAMAGES WHATSOEVER (INCLUDING, WITHOUT LIMITATION, LOST PROFITS, BUSINESS INTERRUPTION, OR LOST INFORMATION) ARISING OUT OF THE USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF INTEL HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. SOME JURISDICTIONS PROHIBIT EXCLUSION OR LIMITATION OF LIABILITY FOR IMPLIED WARRANTIES OR CONSEQUENTIAL OR INCIDENTAL DAMAGES, SO THE ABOVE LIMITATION MAY NOT APPLY TO YOU. YOU MAY ALSO HAVE OTHER LEGAL RIGHTS THAT VARY FROM JURISDICTION TO JURISDICTION. 
+
+TERMINATION OF THIS AGREEMENT. Intel may terminate this Agreement at any time if you violate its terms. Upon termination, you will immediately destroy the Software or return all copies of the Software to Intel.
+ 
+APPLICABLE LAWS. Claims arising under this Agreement shall be governed by the laws of California, excluding its principles of conflict of laws and the United Nations Convention on Contracts for the Sale of Goods. You may not export the Software in violation of applicable export laws and regulations. Intel is not obligated under any other agreements unless they are in writing and signed by an authorized representative of Intel.
+
+GOVERNMENT RESTRICTED RIGHTS. The Software is provided with "RESTRICTED RIGHTS." Use, duplication, or disclosure by the Government is subject to restrictions as set forth in FAR52.227-14 and DFAR252.227-7013 et seq. or their successors. Use of the Software by the Government constitutes acknowledgment of Intel's proprietary rights therein. Contractor or Manufacturer is Intel Corporation, 2200 Mission College Blvd., Santa Clara, CA 95052.
+ 
+SLAOEMISV1/RBK/01-21-00
