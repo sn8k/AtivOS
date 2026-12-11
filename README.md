@@ -4,7 +4,7 @@ Projet expérimental de restauration, d'optimisation et de prise en charge Linux
 
 L'objectif est de prolonger la durée de vie de cette machine avec des solutions reproductibles, et, lorsque les correctifs sont suffisamment validés, de préparer des contributions aux projets Linux concernés.
 
-**État au 10 décembre 2026 : recherche et développement.** Ce dépôt ne contient pas encore une distribution installable ni un pilote noyau ELAN finalisé.
+**État au 11 décembre 2026 : recherche et développement.** Ce dépôt ne contient pas encore une distribution installable ni un pilote noyau ELAN finalisé.
 
 ## Plateforme de référence
 
@@ -19,33 +19,42 @@ L'objectif est de prolonger la durée de vie de cette machine avec des solutions
 |---|---|
 | Batterie et restauration générale | Batterie remplacée, système Linux opérationnel |
 | Rétroéclairage, écran tactile, stylet, rotation, ZRAM | Fonctionnalités de base testées |
-| Veille S3 | Fonctionnelle lors de plusieurs essais ; récupération SmartPad validée ; autres problèmes du dock à surveiller |
+| Veille S3 | Fonctionnelle lors de plusieurs essais ; récupération SmartPad autonome validée ; autres problèmes du dock à surveiller |
 | Turbo CPU / ACPI | Deux mécanismes identifiés ; contournement manuel validé ; patch noyau à compiler et tester |
 | SmartPad ELAN | Activation propriétaire découverte et validée ; v0.2 souris virtuelle conservée en secours |
 | Pincement / multitouch natif | **ATIV SmartPad v0.3.0 — First Contact** : 11/11 tests matériels, reconnu par libinput et KDE |
-| Intégration SmartPad | **First Contact — Awakening** : hotplug, récupération S3, service systemd et démarrage automatique validés ; premier mouvement encore nécessaire |
+| Intégration SmartPad | **First Contact — Autonomy** : activation au repos, hotplug, réveil S3 proactif et démarrage automatique validés |
 | Mesa / accélération graphique | Stratégie de comparaison préparée ; builds expérimentaux non validés |
 | Environnement de compilation | VM Debian interrompue par un crash de l'invité ; diagnostic nécessaire |
+| ATIV Control Center | Proposition de tableau de bord graphique local ; non implémenté |
 
-## SmartPad — First Contact — Awakening
+## SmartPad — jalons expérimentaux
 
-Le décodeur v0.3.0 reste inchangé. Le deuxième jalon ajoute l'activation USB contrôlée (HID-15), la supervision du cycle de vie (HID-16 puis HID-17) et le service systemd (HID-18/19). Les quatre campagnes fonctionnelles totalisent 37/37 contrôles réussis, en plus de la validation de l'activation et du lancement au boot.
+- **First Contact** : décodeur multitouch v0.3.0 (inchangé).
+- **Awakening** : activation USB contrôlée, supervision hotplug et S3, service systemd ; interaction initiale requise.
+- **Autonomy** : activation et création du pavé virtuel sans interaction, récupération proactive au réveil, déploiement par drop-in systemd. La confirmation native reste effectuée au premier contact naturel.
 
-[Documentation du jalon, empreintes et installation expérimentale](docs/awakening.md).
+Les sept checklists fonctionnelles totalisent 61/61 contrôles réalisés avec succès, plus les validations HID-15, HID-19 et HID-20 A/B. Deux contrôles KDE non réalisés dans HID-20bis sont exclus. Résultats rapportés sur la machine de référence, non reproduits sur d'autres machines.
 
-L'activation sans interaction humaine, la stabilité prolongée, la géométrie exacte du capteur et les gestes à trois doigts restent à étudier. Le service peut être actif avant que le pavé virtuel soit prêt.
+[Documentation Autonomy, empreintes, installation et retour arrière](docs/autonomy.md).
+
+La stabilité prolongée, la géométrie exacte du capteur, les gestes à trois doigts, la consommation de ressources et le portage noyau restent à étudier. Le service peut être actif avant que le pavé virtuel soit prêt ou que le protocole natif soit confirmé.
 
 ## Documentation
 
 - [SmartPad ELAN 0740 : protocole, résultats et feuille de route (HID-01 à HID-09)](docs/elan-0740.md)
 - [First Contact : validation HID-10 à HID-14](docs/hid11-hid14-validation.md)
 - [Awakening : validation HID-15 à HID-19](docs/awakening.md)
+- [Autonomy : validation HID-20 à HID-20quater](docs/autonomy.md)
 - [Code source de référence First Contact](tools/elan/hid11-smartpad-v03.py)
 - [Activation USB](tools/elan/hid15-activate.py)
-- [Superviseur actuel](tools/elan/hid17-supervisor.py)
+- [Superviseur Awakening](tools/elan/hid17-supervisor.py)
+- [Superviseur Autonomy (actuel)](tools/elan/hid20ter-supervisor.py)
 - [Service systemd](tools/elan/ativ-smartpad.service)
+- [Drop-in Autonomy](tools/elan/20-autonomy.conf)
 - [Restauration et configuration matérielle](docs/hardware.md)
 - [CPU, ACPI et construction graphique](docs/cpu-mesa.md)
+- [Proposition ATIV Control Center](docs/control-center.md)
 
 Les documents distinguent les mesures sur le matériel des hypothèses et des résultats de simulation. Une réussite ponctuelle n'est pas une garantie de compatibilité universelle.
 
