@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AppDrv>
+<Type>DRV</Type><Cat>COMMUNICATION</Cat><Folder>win32</Folder><Desc>Broadcom BCM4751</Desc><LaunchProcess>install.bat</LaunchProcess><CommandLine>install.bat</CommandLine><ArchiveLimit>0</ArchiveLimit><ClearContent>N</ClearContent><Version>19.14.6362.4</Version></AppDrv>

@@ -1,0 +1,8 @@
+Title: Network: Broadcom BCM47511 Standalone GPS Solution Driver
+Version: A02
+OEM Name: 
+OEM Version: 19.14.6362.4
+Computers: Tablet: ST2
+OS: Windows 8.1 32-bit - 8.1 Pro, Windows 8 32-bit - H, Windows 8.1 32-bit - 8.1, Windows 8 32-bit - Pro, Windows 8 32-bit - EM
+Languages: Chinese Simplified,Japanese,Korean,Spanish,French,Chinese Traditional,German,Br Portuguese,English
+Created: 10/15/2013
