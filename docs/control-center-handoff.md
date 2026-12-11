@@ -28,10 +28,10 @@ Ce dossier complète [control-center.md](https://github.com/sn8k/AtivOS/blob/mai
 
 ## 3. Base technique à reprendre
 
-Fusion (HID-25/HID-25bis) est validée fonctionnellement et déployée sur la tablette. Le document [fusion.md](fusion.md) et les composants Fusion sont publiés sur la branche `main`.
+Efficiency (HID-26) est désormais la version expérimentale de référence, déployée et validée sur la tablette (32/32 contrôles fonctionnels). [Efficiency](efficiency.md) décrit les mesures, limites et procédures de restauration ; [Fusion](fusion.md) reste disponible comme solution de secours.
 
 - Contrôleur USB ELAN `04f3:0740`, révision `0178`, interface 1. Mode natif activé par une séquence USB validée ; ne pas inventer de commandes supplémentaires.
-- Le décodeur v0.7 fonctionne en espace utilisateur via hidraw/uinput. Cinq slots EVDEV type B ; positions absolues `0..2659`, `0..1399`, géométrie déclarée 86 × 50 mm, résolution 31 × 28 unités/mm. Ne pas traiter ces valeurs comme une métrologie physique indépendante.
+- Le décodeur v0.8 (optimisation à sortie identique à la v0.7 sur le corpus testé) fonctionne en espace utilisateur via hidraw/uinput. Cinq slots EVDEV type B ; positions absolues `0..2659`, `0..1399`, géométrie déclarée 86 × 50 mm, résolution 31 × 28 unités/mm. Ne pas traiter ces valeurs comme une métrologie physique indépendante.
 - `0x81` : masque des contacts (b2) ; état par slot `((b[5] >> slot) & 1) | (((b[6] >> slot) & 1) << 1)`.
 - `0x82` : ancrage absolu, X = `((b[2] & 15) << 8) | b[3]`, Y brut = `((b[5] & 15) << 8) | b[6]`, Z = `(b[2] & 0xf0) | (b[5] >> 4)`. Y inversé pour la sortie virtuelle.
 - `0x83` : déplacements relatifs signés de deux contacts ; multiplicateur ×5 si `b[1] & 0x10`, sinon ×1. Consulter le décodeur pour l'identification des slots et les transitions.
@@ -41,12 +41,14 @@ Fusion (HID-25/HID-25bis) est validée fonctionnellement et déployée sur la ta
 
 ### Références de recherche à transmettre à l'agent
 
-Les composants Fusion et les deux documents de conception sont publiés sur GitHub ; les autres scripts de recherche ci-dessous désignent des fichiers de travail locaux du laboratoire, à archiver avec leurs empreintes. Ne pas supposer que ces scripts ou les captures ont été poussés.
+Les composants Fusion et Efficiency, les bancs de mesure HID-26 et les documents de conception sont publiés sur GitHub ; les autres scripts de recherche ci-dessous désignent des fichiers de travail locaux du laboratoire, à archiver avec leurs empreintes. Ne pas supposer que ces scripts ou les captures ont été poussés.
 
 | Fichier / campagne | Utilité |
 |---|---|
 | `docs/control-center.md` (GitHub) | Architecture initiale, sécurité, MVP |
-| `fusion.md` | État du pilote, résultats, installation et rollback |
+| `fusion.md` | Référence précédente et retour arrière |
+| `efficiency.md`, `hid26c-smartpad-v08.py`, `hid26cquinquies-efficiency-supervisor.py`, `26-efficiency.conf` | Référence actuelle, validation, mesures et déploiement |
+| `hid26c-compare.py`, `hid26c-processing-bench.py`, `hid26cquater-sysfs-bench.py`, `hid26cquinquies-measure.py`, `hid26d-energy.py` | Bancs de comparaison et mesures reproductibles |
 | `hid24quinquies-smartpad-v07.py` | Décodeur de référence |
 | `hid25-fusion-supervisor.py`, `hid15-activate.py`, `25-fusion.conf` | Cycle de vie, activation, déploiement |
 | `hid21-geometry.py` | Découverte de la géométrie |
@@ -96,4 +98,12 @@ L'agent devra d'abord lire les documents et inventorier les composants effective
 - empreinte CPU/RAM mesurée au repos et pendant la visualisation ;
 - calibration et opérations privilégiées en lots ultérieurs, après approbation explicite.
 
-**Hors périmètre immédiat : toute implémentation du Control Center ou du SmartPad Inspector.** Le développement principal poursuit Efficiency, puis le portage noyau. Les choix détaillés ci-dessus sont des propositions de conception pour le futur agent, et non des fonctions déjà développées.
+**Hors périmètre immédiat : toute implémentation du Control Center ou du SmartPad Inspector.** Le développement principal poursuit l'étude du portage noyau (Native). Les choix détaillés ci-dessus sont des propositions de conception pour le futur agent, et non des fonctions déjà développées.
+
+## 7. Visibilité de la synchronisation initiale — retour utilisateur HID-26E
+
+Le mainteneur signale l'absence d'indication du moment où toucher puis relâcher le SmartPad pour retrouver un geste exploitable après activation. Voir [le retour utilisateur et les limites dans efficiency.md](efficiency.md#retour-utilisateur--visibilité-du-premier-contact-control-center-moyen-terme).
+
+Proposition à étudier, non implémentée : distinguer dans l'interface l'initialisation (laisser le pavé au repos), la création du périphérique virtuel, la confirmation du mode natif par trois rapports et la synchronisation effective des contacts. Ne déclarer le pavé opérationnel que sur un état effectivement observable. Une notification locale non bloquante, dédupliquée par génération et réservée aux cas où une intervention est utile, pourrait inviter à toucher brièvement puis relâcher ; ne pas imposer un contact manuel lorsque le geste ordinaire suffit. Les rapports de position reçus sans masque connu sont ignorés, ce qui constitue une hypothèse explicative et non un diagnostic certain de l'expérience utilisateur.
+
+Privilégier un état structuré en lecture seule et un agent de session non privilégié, sans second lecteur HID ni polling agressif des journaux. Le cas SDDM et écran verrouillé devra être étudié séparément. La synchronisation transparente dans le futur pilote est préférable à une dépendance permanente envers une notification. Aucun développement graphique ni nouveau protocole engagé.
