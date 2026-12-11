@@ -4,7 +4,7 @@ Projet expérimental de restauration, d'optimisation et de prise en charge Linux
 
 L'objectif est de prolonger la durée de vie de cette machine avec des solutions reproductibles, et, lorsque les correctifs sont suffisamment validés, de préparer des contributions aux projets Linux concernés.
 
-**État au 11 décembre 2026 : recherche et développement.** Ce dépôt ne contient pas encore une distribution installable ni un pilote noyau ELAN finalisé.
+**État au 11 décembre 2026 : Fusion déployée et validée sur la machine de référence ; recherche et développement en cours.** Ce dépôt ne contient pas encore une distribution installable ni un pilote noyau ELAN finalisé.
 
 ## Plateforme de référence
 
@@ -22,23 +22,29 @@ L'objectif est de prolonger la durée de vie de cette machine avec des solutions
 | Veille S3 | Fonctionnelle lors de plusieurs essais ; récupération SmartPad autonome validée ; autres problèmes du dock à surveiller |
 | Turbo CPU / ACPI | Deux mécanismes identifiés ; contournement manuel validé ; patch noyau à compiler et tester |
 | SmartPad ELAN | Activation propriétaire découverte et validée ; v0.2 souris virtuelle conservée en secours |
-| Pincement / multitouch natif | **ATIV SmartPad v0.3.0 — First Contact** : 11/11 tests matériels, reconnu par libinput et KDE |
-| Intégration SmartPad | **First Contact — Autonomy** : activation au repos, hotplug, réveil S3 proactif et démarrage automatique validés |
+| Pincement / multitouch natif | **Integrity v0.7** : cinq slots EVDEV, gestes KDE à trois et quatre doigts, décodage relatif ×1/×5, protection des ancrages |
+| Intégration SmartPad | **Fusion (HID-25/HID-25bis)** : activation au repos, hotplug, réveil S3 et démarrage automatique validés, 18/18 contrôles fonctionnels |
+| Efficiency — HID-26 | Prochaine mission : mesures CPU, mémoire, réveils et énergie |
+| Native — HID-27 | Portage noyau à étudier après Efficiency |
 | Mesa / accélération graphique | Stratégie de comparaison préparée ; builds expérimentaux non validés |
 | Environnement de compilation | VM Debian interrompue par un crash de l'invité ; diagnostic nécessaire |
-| ATIV Control Center | Proposition de tableau de bord graphique local ; non implémenté |
+| ATIV Control Center et SmartPad Inspector | Moyen terme, confiés à un agent de développement ; documentation uniquement à ce stade |
 
 ## SmartPad — jalons expérimentaux
 
-- **First Contact** : décodeur multitouch v0.3.0 (inchangé).
+- **First Contact** : décodeur multitouch v0.3.0 (conservé).
 - **Awakening** : activation USB contrôlée, supervision hotplug et S3, service systemd ; interaction initiale requise.
 - **Autonomy** : activation et création du pavé virtuel sans interaction, récupération proactive au réveil, déploiement par drop-in systemd. La confirmation native reste effectuée au premier contact naturel.
+- **Full Hand** : cinq contacts indépendants validés au niveau EVDEV.
+- **Precision (v0.6)** : décodage des deux échelles de déplacement relatif.
+- **Integrity (v0.7)** : rejet des ancrages absolus impossibles et récupération conservatrice.
+- **Fusion** : superviseur Autonomy associé à Integrity, déploiement permanent réversible par surcharge systemd.
 
-Les sept checklists fonctionnelles totalisent 61/61 contrôles réalisés avec succès, plus les validations HID-15, HID-19 et HID-20 A/B. Deux contrôles KDE non réalisés dans HID-20bis sont exclus. Résultats rapportés sur la machine de référence, non reproduits sur d'autres machines.
+Les sept checklists antérieures à Fusion totalisent 61/61 contrôles réalisés avec succès, plus les validations HID-15, HID-19 et HID-20 A/B. Deux contrôles KDE non réalisés dans HID-20bis sont exclus. Fusion ajoute 18/18 contrôles fonctionnels (HID-25 et HID-25bis). Le bilan de rejeu Integrity porte sur neuf captures disponibles, 62 357 rapports et 61 032 trames. Résultats rapportés sur la machine de référence, non reproduits sur d'autres machines.
 
-[Documentation Autonomy, empreintes, installation et retour arrière](docs/autonomy.md).
+[Documentation Fusion, empreintes, installation et retour arrière](docs/fusion.md). Autonomy reste disponible comme solution de secours.
 
-La stabilité prolongée, la géométrie exacte du capteur, les gestes à trois doigts, la consommation de ressources et le portage noyau restent à étudier. Le service peut être actif avant que le pavé virtuel soit prêt ou que le protocole natif soit confirmé.
+La stabilité prolongée, la précision physique, les petites dérives résiduelles, les gestes libinput à cinq doigts, la consommation de ressources et le portage noyau restent à étudier. Le service peut être actif avant que le pavé virtuel soit prêt ou que le protocole natif soit confirmé. Les derniers tests Fusion ne constituent pas une nouvelle validation spécifique à cinq doigts après veille. Les champs Z et les états de contact restent expérimentaux ; aucun rejet de paume ni recalibrage matériel n'est activé.
 
 ## Documentation
 
@@ -46,15 +52,20 @@ La stabilité prolongée, la géométrie exacte du capteur, les gestes à trois 
 - [First Contact : validation HID-10 à HID-14](docs/hid11-hid14-validation.md)
 - [Awakening : validation HID-15 à HID-19](docs/awakening.md)
 - [Autonomy : validation HID-20 à HID-20quater](docs/autonomy.md)
+- [Fusion : validation, déploiement et limites](docs/fusion.md)
 - [Code source de référence First Contact](tools/elan/hid11-smartpad-v03.py)
 - [Activation USB](tools/elan/hid15-activate.py)
 - [Superviseur Awakening](tools/elan/hid17-supervisor.py)
-- [Superviseur Autonomy (actuel)](tools/elan/hid20ter-supervisor.py)
+- [Superviseur Autonomy (secours)](tools/elan/hid20ter-supervisor.py)
+- [Décodeur Integrity v0.7](tools/elan/hid24quinquies-smartpad-v07.py)
+- [Superviseur Fusion (actuel)](tools/elan/hid25-fusion-supervisor.py)
 - [Service systemd](tools/elan/ativ-smartpad.service)
 - [Drop-in Autonomy](tools/elan/20-autonomy.conf)
+- [Drop-in Fusion](tools/elan/25-fusion.conf)
 - [Restauration et configuration matérielle](docs/hardware.md)
 - [CPU, ACPI et construction graphique](docs/cpu-mesa.md)
 - [Proposition ATIV Control Center](docs/control-center.md)
+- [Dossier de reprise Control Center / SmartPad Inspector](docs/control-center-handoff.md)
 
 Les documents distinguent les mesures sur le matériel des hypothèses et des résultats de simulation. Une réussite ponctuelle n'est pas une garantie de compatibilité universelle.
 
