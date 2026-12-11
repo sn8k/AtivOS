@@ -1,0 +1,11 @@
+# CP210x Runtime — référence pour Horizon / Proximity
+
+2026-12-11. Complément à [l'audit des pilotes Windows](windrivers-audit.md), HD-07E/F.
+
+Ressource signalée par le mainteneur : https://github.com/benrichards86/Meteor-Flash-Utility/tree/master/Meteor%20Flash%20Utility/CP210xRuntime
+
+Inventaire GitHub vérifié : CP210xRuntime.dll (43520 octets, blob 1163721409692204ec1578b100b7ad00533ee15e), CP210xRuntime.exp (1946), CP210xRuntime.lib (3692), CP210xRuntimeDLL.h (4152, blob 370ab74ba91aa814f54c8dd8d8fdc3eddfd504a5). En-tête lu : CP2104 version 0x04, API WINAPI ReadLatch (pointeur WORD), WriteLatch (mask WORD, latch WORD), GetPartNumber (pointeur BYTE), fonctions de chaînes produit/série/interface. Pas de preuve de version exacte ni d'identité avec la dépendance Broadcom 2012 ou 2014 ; DLL non analysée/exécutée.
+
+Références constructeur prioritaires : [AN223 Runtime GPIO Control](https://www.silabs.com/documents/public/application-notes/an223.pdf), [AN978 CP210x USB-to-UART API](https://www.silabs.com/documents/public/application-notes/an978-cp210x-usb-to-uart-api-specification.pdf), [page VCP Silicon Labs](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers?tab=downloads). La documentation et le header confirment la sémantique du masque GPIO et du latch ; l'API travaille sur un handle de port COM. La bibliothèque est générique, ne contient pas la logique GNSS propre au BCM47511. Le plug-in BcmGnssGpioCp210x.dll contemporain et la configuration Samsung exacte restent recherchés. Le plug-in Broadcom 2014 déjà étudié constitue une référence comparative.
+
+HD-07 : comparer signatures, imports, versions et architecture PE des bibliothèques disponibles ; préférer les documents et packages officiels à une copie tierce. Mettre en correspondance les appels du plug-in Broadcom avec les fonctions cp210x du noyau Linux 6.12 et l'API GPIO character device, sans développer ni tester de commande active. V6 ne discrimine pas les deux convertisseurs. Ne pas déduire le câblage, lire les latches physiques, ouvrir les ttyUSB, modifier GPIO ou flasher les CP2104. Aucun binaire ajouté au dépôt ; aucune action matérielle. Vérifier les droits de redistribution avant toute copie publique.
