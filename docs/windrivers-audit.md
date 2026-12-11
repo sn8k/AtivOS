@@ -2,9 +2,9 @@
 
 Date : 2026-12-11. Complément à [Hardware Discovery Results](hardware-discovery-results.md).
 
-Source : [Documentations/WinDrivers](../Documentations/WinDrivers), branche main. Inventaire récursif Git non tronqué (392 entrées dans le dépôt au moment de la lecture). Aucun package GNSS BCM47511/4752 identifiable par nom de fichier dans cet inventaire. Aucun exécutable ni binaire propriétaire exécuté ou copié pour cette revue ; seuls noms, métadonnées et fichiers texte sélectionnés ont été examinés.
+Sources : [Documentations/WinDrivers](../Documentations/WinDrivers) et [Documentations/GPS_BCM4751_W8_A02-P0P15_ZPE](../Documentations/GPS_BCM4751_W8_A02-P0P15_ZPE), branche main. Le second répertoire a été signalé par le mainteneur après le premier inventaire, qui ne contenait pas de package GNSS identifiable. Aucun exécutable ni binaire propriétaire exécuté ou copié pour cette revue ; seuls noms, métadonnées et fichiers texte sélectionnés ont été examinés.
 
-## Packages
+## Packages WinDrivers
 
 | Package | Pertinence |
 |---|---|
@@ -19,7 +19,7 @@ Source : [Documentations/WinDrivers](../Documentations/WinDrivers), branche main
 
 Répertoire : `Documentations/WinDrivers/PN544 NFC Driver (SPB, Win8 x86) 1.3.4.4_WHCK/`.
 
-INF et DrvInfo.ini lus directement : ACPI\\NXP5441, NTx86, DriverVer 09/14/2012,1.3.4.4. Notre DSDT expose NXP5440. Ne pas traiter ce package comme pilote exact de la machine. L'INF contient `SupportedUartHwIds` incluant `USB\\VID_10C4&PID_EA60&REV_0100`, un convertisseur FTDI et une chaîne SSID/SSVID. Cela corrobore l'existence d'un transport UART dans cette famille malgré le libellé SPB. Il ne prouve pas le raccordement des deux CP2104 de notre tablette. L'INF définit aussi des paramètres de polarité, radio, idle, téléchargement firmware et configuration EEPROM ; ne pas appliquer ces valeurs à notre matériel.
+INF et DrvInfo.ini lus directement : ACPI\NXP5441, NTx86, DriverVer 09/14/2012,1.3.4.4. Notre DSDT expose NXP5440. Ne pas traiter ce package comme pilote exact de la machine. L'INF contient `SupportedUartHwIds` incluant `USB\VID_10C4&PID_EA60&REV_0100`, un convertisseur FTDI et une chaîne SSID/SSVID. Cela corrobore l'existence d'un transport UART dans cette famille malgré le libellé SPB. Il ne prouve pas le raccordement des deux CP2104 de notre tablette. L'INF définit aussi des paramètres de polarité, radio, idle, téléchargement firmware et configuration EEPROM ; ne pas appliquer ces valeurs à notre matériel.
 
 Artefacts intéressants (tailles en octets, SHA blob Git, pas SHA-256 du fichier) :
 
@@ -32,8 +32,37 @@ Artefacts intéressants (tailles en octets, SHA blob Git, pas SHA-256 du fichier
 
 Les PDB peuvent contenir des symboles, types, chemins et structures utiles à la compréhension du transport. Leur contenu et leur correspondance avec les DLL n'ont pas encore été vérifiés. Les DLL de firmware libpn544_C2fw et C3fw existent aussi ; analyse statique uniquement, aucun chargement ni flash.
 
-## Handoff HD-07E
+## BCM47511 : nouvelle référence GNSS contemporaine
 
-Récupérer le package PN544 dans un répertoire de référence isolé, sans exécuter les binaires. Calculer SHA-256 et comparer à la DLL NXP5440 déjà étudiée. Vérifier GUID/age CodeView RSDS de chaque couple DLL/PDB avant d'utiliser les symboles ; si non concordants, traiter les résultats comme références de version voisine. Examiner les symboles de transport, sélection du port, états et temporisations, DTR/RTS, distinctions SPB/UART, tramage et configuration. Ne pas reproduire de séquence active ; ne pas redistribuer de binaires supplémentaires. La présence de binaires et PDB propriétaires dans un dépôt public mérite une vérification des droits de redistribution par le mainteneur ; aucun changement de ces fichiers décidé.
+Répertoire : `Documentations/GPS_BCM4751_W8_A02-P0P15_ZPE/`. Le fichier Version.txt identifie BCM47511 Standalone GPS Solution, A02, version 19.14.6362.4, Tablet ST2, Windows 8/8.1 32 bits, créé le 15/10/2013. Desc.xml confirme la version. Le [pilote Dell P0P15](https://www.dell.com/support/home/en-ca/drivers/driversdetails?driverid=p0p15) correspond au nom de l'archive et à la version. DriverVer des INF : 04/10/2012, 19.14.6362.4. Package Dell, pas Samsung ; référence du composant candidat identique, transport et câblage de l'ATIV non confirmés.
 
-La recherche du BCM47511 Samsung exact reste ouverte. Ne pas répéter V6 ni attribuer les CP2104 sans preuve. La campagne HD-06 reste clôturée ; HD-07 demeure une étude hors ligne. Aucun impact ELAN Native.
+### Fichiers et preuves textuelles
+
+| Fichier (Win32/) | Information |
+|---|---|
+| BcmGnss.dll | Moteur GNSS, 4510792 octets, blob 333c3d9ee0bf291bbfd99b6b0076cbe717bf1326 |
+| BcmGnssBus.sys | Transport ACPI/UART/GPIO, 77384 octets, blob 3f2557d76e98f66938e3ac1bed0196c9d65445df |
+| BcmGnssGpioAcpi.dll | Plug-in GPIO ACPI, 54344 octets |
+| BcmGnssBus.inf | ACPI BRCMGPS, BCMGNSS, BCM4750, BCM4751, BCM4752 ; aucun identifiant CP210x dans les modèles INF |
+| BcmGnssConfig.xml | acPortName BCMGNSS1, lBaudRate 115200, RfType GL_RF_47511_BRCM_EXT_LNA, FrqPlan FRQ_PLAN_26MHZ_2PPM |
+| install_47511.bat / install_4751.bat | Sélection CoreId 47511 / 4751 |
+| install.bat | CoreId par défaut 47511 ; chemin ACPI et branche conditionnelle CP210x |
+| Readme.txt | Documentation des transports, tests, historique de développement |
+
+Installer/ contient How.to.install.pdf et broadcom_Location_x86_ACPI_LTO_19.14.6362.4.msi. Leur contenu n'a pas été analysé.
+
+Readme.txt §2 décrit le moteur BcmGnss.dll, le wrapper BcmGnssBus.sys, le transport ACPI/UART et BcmGnssGpioAcpi.dll. I2C non pris en charge dans cette version décrite. Le README qualifie sa version d'évaluation ; ne pas confondre ce texte générique avec une certification du package Dell complet. BCM47511 = nom de kit Beluga, BCM4751 = Thames (§4.2.3).
+
+Point majeur : install.bat contient une branche INSTALL_CP210X, qui prévoit BcmGnssGpioCp210x.dll, CP210xRuntime.dll, cp210x.reg et Docs/cp210x.txt. Ces fichiers ne figurent pas dans l'arborescence Win32/ inspectée ni parmi les deux fichiers directement présents dans Installer/. Le MSI n'a pas été extrait : leur absence à l'intérieur du MSI n'est pas établie. Les scripts font également référence à Tests/BCM47511.reg et Tools/devcon.exe absents de l'arborescence Win32/. Le README §4.2.3 mentionne install_cp210x.bat pour les kits d'évaluation USB ; historique du 13/09/2012 : procédure de mise hors tension CP210x préservant la NVRAM du récepteur. Ces preuves montrent une variante CP210x prévue dans la famille logicielle BCM47511, pas une preuve de câblage Samsung. Le débit 115200 est une valeur de configuration du package, pas une mesure sur l'ATIV.
+
+### Conséquences pour Horizon
+
+Le moteur 47511 de 2012 devient la référence comparative prioritaire avec le pilote générique 4752 de 2014 précédemment étudié. Rechercher statiquement la sélection du transport, les chemins HAL, les messages d'initialisation et d'arrêt, le framing propriétaire, les checksums et la séparation entre NMEA produit par le moteur hôte et données réellement échangées sur UART. Ne pas présumer un flux NMEA directement accessible sur ttyUSB. Comparer les commandes GPIO avec le plug-in CP210x du package 2014, sans transposer automatiquement les valeurs du plug-in ACPI.
+
+Retrouver les fichiers CP210x et registres de la même version si possible ; inspecter le MSI uniquement par extraction hors ligne sans installation ni exécution. Le package Samsung exact et l'identité physique des deux convertisseurs restent inconnus. Ne pas ouvrir les ttyUSB, modifier DTR/RTS/GPIO ou envoyer de commande sur la base de cette seule analyse. Tenir compte de la préservation NVRAM dans tout futur protocole.
+
+## Handoff HD-07E/F
+
+Récupérer les références GPS et PN544 dans un répertoire isolé, sans exécuter les binaires. Calculer SHA-256 et comparer les versions aux pilotes déjà étudiés. Pour PN544, vérifier GUID/age CodeView RSDS de chaque couple DLL/PDB avant d'utiliser les symboles ; si non concordants, traiter les résultats comme références de version voisine. Examiner transport, sélection du port, états et temporisations, DTR/RTS, distinctions SPB/UART, tramage et configuration. Pour GNSS, analyser en priorité la version 19.14.6362.4, rechercher les dépendances CP210x manquantes et documenter les différences ACPI/USB. Ne pas reproduire de séquence active ; ne pas redistribuer de binaires supplémentaires.
+
+La présence de binaires et PDB propriétaires dans un dépôt public mérite une vérification des droits de redistribution par le mainteneur ; aucun changement de ces fichiers décidé. La recherche du BCM47511 Samsung exact reste ouverte. Ne pas répéter V6 ni attribuer les CP2104 sans preuve. La campagne HD-06 reste clôturée ; HD-07 demeure une étude hors ligne. Aucun impact ELAN Native.
