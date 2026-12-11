@@ -1,0 +1,486 @@
+Microsoft Windows_Location SOFTWARE RELEASE FORM 2014-04-23
+**********************************************************************
+
+CONTENTS
+**********************************************************************
+
+     1. NAME AND DESCRIPTION
+     2. TARGET PRODUCTS
+     3. SOFTWARE PACKAGE
+     4. RELEASE HISTORY
+
+1. NAME and DESCRIPTION
+**********************************************************************
+
+    - Release name: Microsoft_Windows_Location
+    - Driver version: 20.20.2502.18
+    - Toolchain: Windows SDK/WDK
+
+2. TARGET PRODUCTS
+**********************************************************************
+
+    Microsoft Windows_Location
+
+
+3. SOFTWARE PACKAGE
+**********************************************************************
+    See Readme.txt
+    
+
+4. RELEASE HISTORY
+**********************************************************************
+2014-04-23 [Version 20.20.2502.18]
+            BcmGnss.dll
+                - SUPL 2.0 fixes for tests Con010-4 and Con033
+                
+2013-12-11 [Version 20.18.8498.17]
+            BcmGnss.dll
+                - Support for 47521 added.
+                
+2013-09-10 [Version 20.18.1477.13]                
+            BcmGnss.dll
+                - Updated GNSS engine, see MicrosoftWindowsLocationGllReleaseNotes.txt.
+                - SUPL related fixes.
+                - Removed support for auto-collect ephemeris
+                
+2013-08-02 [Version 19.17.7068.12]
+            BcmGnssBus.sys
+                - Fixed the boot time delay caused by the introduction of
+                  traditional COM ports in the reference platforms.
+                - For test only purpose, added support for CP21x.
+                - Removed support that allowed to install bus driver as filter driver as it is not
+                  needed.
+            BcmGnssLocationSensor.dll
+                - Reduced GNSS engine startup time
+            BcmGnssLocationSensor.inf
+                - Relocated registry root SOFTWARE\Broadcom\Location to 
+                    SYSTEM\CurrentControlSet\Control\RadioManagement\Misc\BcmGnssRadioManager\Location
+            BcmGnss.dll
+                - Minor engine improvements, see MicrosoftWindowsLocationGllReleaseNotes.txt.
+                - Changed "AidingMask" configuration to "AssistanceSources"
+                - Relocate registry root SOFTWARE\Broadcom\Location to 
+                    SYSTEM\CurrentControlSet\Control\RadioManagement\Misc\BcmGnssRadioManager\Location
+				- Set default SUPL certificate path to [LoggingDir]\SuplCert.cer
+            BcmGnssAtRil.dll
+                - Handle ERROR returned from AT commands.
+				- Add support for AT commands AT^NISMSFWD and AT+XCELLINFO
+            Readme.txt
+                - Added installation prerequisites for Windows 7
+                - Added more descriptions for Trace*.bat and debugging
+
+2013-06-10 [Version 19.17.1900.12]
+            BcmGnssBus.sys
+                - Automatically configure to use optimal baud rate.
+            BcmGnss.dll
+                - Minor engine improvements, see MicrosoftWindowsLocationGllReleaseNotes.txt.
+                - Set RRLP capability in SUPLSTART message.
+            Added *CP210x*.pdb
+            Updated Trace*.bat to improve usability, see Readme.txt 4.3.1.2
+            
+2013-05-23 [Version 19.17.0202.12]
+            BcmGnss.dll
+                - New engine, see MicrosoftWindowsLocationGllReleaseNotes.txt.
+                - Registry HKLM\Software\Broadcom\Location\HAL
+                    LogEnabled [REG_DWORD]:
+                        -1 : Log enabled to trace but not log file
+                        0 or name absent: Log disabled
+                        1: Log enabled to trace and log file
+            BcmGnssBus.sys
+                - Support installation on COM port
+                    - Added install_4752C2.bat
+                - Fixed corner case bug in repeated disable/enable
+            BcmGnssLocationSensor.dll
+                - Support NMEA through sensor API
+                    - Updated WPD buffer size to 8MB
+                - Support for SENSOR_PROPERTY_CLEAR_ASSISTANCE_DATA
+            Windows_Location_Sensor.pdf
+                - Updated connectors to reflect current design
+
+2013-04-10 [Version 19.16.6415.11]
+            SerialLog.py
+                - Added packet grouping for BCM4752 ASIC as default
+            BcmGnssBus.sys
+                - Reduced boot time
+                - Limit one ACPI GPIO resouce
+            BcmGnss.dll
+                - New engine, see MicrosoftWindowsLocationGllReleaseNotes.txt.
+
+2013-04-10 [Version 19.16.5446.11]
+            BcmGnss.dll
+                - Default to build with BCM4752 controller
+                - Fixed a corner case handle leak
+                - Fixed a corner case position request takes longer to complete
+                - Increased serial read buffer size to optimize for BCM4752
+            BcmGnssBus.sys
+                - Reduced UART read timeout
+            BcmGnssLocationSensor.inf
+                - Added more project ID strings
+            BcmGnssAtRil.dll
+                - Added support for CommandSessions to send AT commands
+                - Added support to get registered provider information (MCC 
+                  and MNC) from the OS
+            Readme.txt
+                - Updated section 4.2.1
+                
+2013-03-31 [Version 19.16.4103.11]
+            BcmGnss.dll
+                - Removed support for ASIC types older than BCM4752. Driver
+                  package for BCM47511 and older will be released separately.
+                  For this reason, where will be only one engine in the driver
+                  package, so the name Sardine in BcmGnss"Sardine".dll is no
+                  longer necessary.
+                - Trace always available through BcmGnssLocationSensor
+                - Disabled compiler optimization due to unexpected behaviors
+            BcmGnssAtRil.dll
+                - Fixed memory leak in a corner case
+            BcmGnssBus.sys
+                - Pass purge request to lower level drivers
+            BcmGnssLocationSensor.dll
+                - Fixed WHCK failures
+            BcmGnssLocationSensor.inf
+                - Removed support for ASIC types older than BCM4752 
+            CP210xRuntime.dll (applicable to non-ACPI UART boards only)
+                - Fixed memory leaks
+
+2013-03-12 [Version 19.16.1742.11]
+            BcmGnssLocationSensor.dll
+                - Fixed unpair StopIdle/ResumeIdle
+                - Fixed sensor state update only if radio is enabled
+                - Updated Client Report Interval (CRI) to floor by 1000 msec
+                    CRI < 1000, return failure
+                    Effective CRI = 1000 * floor(CRI/1000.0f)
+            BcmGnssLocationSensor.inf
+                - Added new install sections for 4752, 47511, 4751 and CP21x.
+                  All ASIC specific settings are part of these sections.
+            BcmGnssSardine.dll and BcmGnss.dll
+                - Fixed resource leaks after recover from assert
+                - Fixed a deadlock in the current log file due to opened for
+                  read by other process. Default is no SHARE_READ. Added 
+                  LogFileShareRead="true" in XML and registry to allow share.
+            SensorDiagnosticTool.exe
+                - Not included, see Readme.txt to acquire
+            traceview.exe 
+                - Not included, see Docs\traceview.txt to acquire
+            CP210xRuntime.dll (applicable to non-ACPI UART boards only)
+                - Upgraded to version 3.3.0.0
+            BcmGnssGpioCp210x.dll
+                - Fixed a bug in deinitialization
+            *.cat files support both Windows 8 and 7
+            BcmGnssBus.sys
+                - Adjusted supported baud rate range
+                    Minimum from 1200 to 38400
+                    Maximum from 1600000 to 3200000
+                    Default 921600
+            
+2013-02-07  [Version 19.15.8473.11]
+            Readme.txt
+                - Updated section 3 (installation procedure)
+                - Added file descriptions to scripts
+            BcmGnssConfig.xml
+                - Added more jobs
+                - Upgraded to LTO version 3
+                - Default install is BCM4752, see Readme.txt 3.4
+                - Updated install script, see Readme.txt 3.2.2
+            BcmGnssSardine.dll
+                - Engine official version 11
+                - Fixed UART flow control bug
+            Updated and added test scripts in %OS%\Tests, see Readme.txt 4.3 
+            BcmGnssBus.inf
+                - Added a new device install section for 4752 devices with
+                  device id ACPI\BCM4752. The EUFI bios on these devices will 
+                  not have have the nReset GPIO resource.
+
+2013-01-23  [Version 19.15.6527.11]
+            Windows_Location_Sensor.pdf
+                - Added BcmGnssSardine.dll
+            BcmGnss.dll and BcmGnssSardine.dll
+                - Time reference from NTP
+                - Added to registry HKLM\Software\Broadcom\Location\HAL
+                    AsicBaudRate [REG_DWORD] for baud rate override
+                    DebugLevel [REG_DWORD] for HAL debug
+                    PowerOnDelayMsec [REG_DWORD] for serial tuning
+                    AcSuppressNvmemWrite [REG_BINARY] to skip writing NVRAM
+                - Delay for 200 msec after ASIC off to ensure proper shutdown
+                - Fixed registry NVRAM boundary bug
+                - Added to registry HKLM\Software\Broadcom\Location\GLL
+                    GlobalIgnoreFlags [REG_DWORD] to ignore aiding fields
+                - Added to registry HKLM\Software\Broadcom\Location\SUPL
+                    SslDebug [REG_BINARY] to debug SSL
+            BcmGnssSardine.dll
+                - Engine API version from 9 to 12
+                - Engine version from 10 to 11
+                - Upgrade LTO version from 2 to 3
+            BcmGnssLocationSensor.dll
+                - Updated engine shutdown timeout from 2 to 5 seconds
+                - Fixed a bug where position event sometimes are not reported
+                - Temporarily disable NMEA output due to buffer overflow issue
+                - Delay engine shutdown command to work-around ghost client
+            BcmGnssConfig.xml
+                - Updated baud rate from 115200 to 921600
+            Serial_Stress_*_Satellites.bat
+                When test finishes, pause before enabling location driver.
+
+2012-11-12  [Version 19.14.9836.6]
+            BcmGnssBus.sys
+                - Updated baud rate to 921600
+            BcmGnss.dll
+                - Engine version 19.6
+            BcmGnssSardine.dll
+                - Engine version 19.10
+            BcmGnss*.dll
+                - Write NVRAM to registry in a single operation
+
+2012-10-19  BcmGnssLocationSensor.dll
+            BcmGnss*.dll
+                - Added SENSOR_DATA_TYPE_NMEA_SENTENCE data field
+
+2012-10-18  BcmGnssLocationSensor.dll
+                - Fixed the following data field types from VT_R4 to VT_R8
+                    SENSOR_DATA_TYPE_TRUE_HEADING_DEGREES
+                    SENSOR_DATA_TYPE_HORIZONAL_DILUTION_OF_PRECISION
+                    SENSOR_DATA_TYPE_VERTICAL_DILUTION_OF_PRECISION
+                    SENSOR_DATA_TYPE_POSITION_DILUTION_OF_PRECISION
+                    
+2012-10-04  BcmGnssLocationSensor.dll
+                - Fixed crash recovery mechanism.
+                
+2012-09-28  BcmGnssAtRil.dll                
+                - Disconnect from all IMbnDevice interfaces when receiving 
+                REMOVAL notifications from IMbnDeviceServicesEvents, to allow 
+                the modem firmware to update.
+                - Timing Advance if the modem sends it.
+                - Fix the WAP Push message parser to not to be too smart.
+            BcmGnssLocationSensor.dll
+                - Improvement to thread synchronization to avoid deadlock.
+            BcmGnss*.dll
+                - Fixed a case where WINHTTP downloader is not thread safe,
+                which leads to URL corruption.
+
+2012-09-21  BcmGnss*.dll
+                - Serial error report format updated:
+                    - Original:
+                        SIO,RxERR
+                    - Update:
+                        SIO:RxERR
+            Serial_Validate.bat
+                - Updated to be more specific on each error and also ignore
+                "Seq err (algo change)" as they are not critical.
+            BcmGnssLocationSensor.dll
+                - Send IRM QUIT command repeateldy until glls quits. To help
+                solve code 3 problems.
+                
+2012-09-20  Resolved binscope errors
+            BcmGnss*.dll 
+                - Fixed SUPL NI initialization error
+                - Validate integrity of download reference time
+
+2012-09-13  BcmGnss*.dll 
+                - Disabled NMEA output and IRM input through UDP by default as
+                it is only useful during testing. It can be enabled by importing
+                NetworkIoOn.reg.
+                - Added WSACleanup during shutdown.
+                - For CP210x UART, send the deep sleep sequence so as to not 
+                reset the NVRAM on the ASIC
+                - Add support for SUPL NI
+                - Add support for "Timing Advance" parameter in LTE cell ID 
+                for SUPL
+
+2012-09-07  BcmGnssBus.sys
+                - Fixed an yellow bang issue reported on x86 platforms.
+
+2012-08-28  BcmGnssLocationSensor.dll
+                - Fixed a by "Setting report interval does not work as expected
+                  if the interval is higher than 60 seconds. Say 65"
+                - Fixed the Radio Manager to remove the GNSS radio from the 
+                PC Settings Wireless UI when the location driver is disabled.
+            BcmGnssBus.sys
+                - Fix for a WHCK test crash due to insufficient stack size.
+                - Changing the port name to BCMGNSS1 from COM22 to avoid 
+                  potential collision.
+            BcmGnssConfig.xml 
+                - Changing the port name to BCMGNSS1 from COM22 to avoid 
+                  potential collision.
+            BcmGnss*.dll 
+                - Download LTO based on internet connection event notification 
+                (WiFi or broadband) and Minimum Elapsed Second Before Refresh. 
+                Based on UTC time when LTO was last downloaded
+                - Download reference time when internet connect is available.
+                Ensure to disable internet connection while testing against
+                simulator.
+                - gldata.sto is stored in registry. Use Tests/Delete_STO.bat to
+                delete the content as described in section 4.2.2.
+                - LogRawByteStreamPerLine is disabled by default. Import 
+                Tests/LogRawByteStreamOn.reg to enable, if needed for UART 
+                driver debugging.
+                
+2012-08-23  BcmGnssLocationSensor.dll
+                - Fix WHCK RadioManager system test failures.
+            BcmGnss*.dll
+                - Added support for SUPL alternate H-SLP 
+                - Added <hal SslMethod="TLSv1_1> and <hal SslMethod="TLSv1_2>
+                to support TLS v1.1 and v1.2 when using a secure connection
+                to the SUPL server.                            
+                
+2012-08-20  BcmGnssSardine.dll
+                - Added support for BCM4752
+            BcmGnss*.dll
+                - Log is disabled by default
+                - Use %OS%\Test\*.reg to configure settings. Example, LogOn.reg.
+                  Driver restart is required for new settings to take effect.
+                
+2012-07-28  BcmGnss.dll
+                - Allow override of SUPL settings through the registry.
+
+2012-07-23  BcmGnssLocationSensor.dll 
+                - Added ExitShutdown() for PnP rebalancing
+                - Resolved leaks by removing unnecessary CoCreateInstance
+                - Ignore the report interval value 0 from location client
+            BcmGnss.dll
+                - Added byte stream dump to aide UART driver debugging
+                - Fixed a yellow bang by the correct state upon shutdown
+                - Fixed a bug for LogEnabled in registry is not recognized by
+                GNSS engine.
+            BcmGnssBus.sys
+                - Allow device disable from device manager
+                - Delete Location Sensor device when the bus driver receives
+                ReleaseHardware callback. WHCK equivalent is PnP Test failure.
+                - Marking bus driver exclusive. Only one client can have an 
+                open handle to it any point in time.
+                
+2012-07-21  BcmGnss.dll               
+                - Add support to download assistance time from Broadcom Server
+                - Add support to download LTO when GLL request assistance data
+                - Add support to download RTI
+            
+2012-07-16  Improved installation and test scripts
+            BcmGnssLocationSensor.dll and BcmGnss.dll
+                - Improved assertion handling
+            BcmGnss.dll
+                - Added registry override in %OS%\Tests\*.reg, see all files for 
+                  details
+                - Use WinHttp instead of WinINET for LTO download
+                - Added automatic CP210x port number detection, where port will
+                  be opened and closed once.
+                - Added support for ECID, SUPL for LTE and SSL and PGLOR,NET
+                - Fixed resource leaks in SUPL
+                - Added 100 msec delay after ASIC is on to accommodate for UART
+            BcmGnssGpioAcpi.dll
+                - Renamed from ACPI\BcmGnssGpio.dll
+                - Fixed resource leak by removing printf
+            BcmGnssGpioCp210x.dll
+                - Renamed from CP210x\BcmGnssGpio.dll
+                
+2012-07-03  BcmGnssLocationSensor.dll and BcmGnss.dll
+                - Added workaround to handle ghost clients in sensor framework
+                - Fixed The second event registration doesn't get event form 
+                GPS when Desired Accuracy is high.
+                - Fixed a bug when radio is off, run SDT, and state is showing 
+                INITIALIZING, it should be NOT_AVAILABLE 
+            BcmGnssAtRil.dll
+                - Fixed leakage
+
+2012-06-26  Added version resource to all binary files. 
+                - The version format has change such that the last 6 digit
+                number is now in the middle two sections due to the 16-bit 
+                version limit in Windows. The sample format is: 19.13.6789.4,
+                where it would originally be 3.19.4.136789. We are dropping the
+                number 3 has it rarely changes.
+            BcmGnssConfig.xml
+                - Added <hal LtoDownloadPeriodMinute="120" /> to automatically 
+                download LTO file in the background every 120 minutes. This 
+                value is configurable. See BcmGnssConfig.xml for details.
+                - Added <hal arp-supl-enable="true" /> to support SUPL 1.0 SI.
+                This only works if the platform supports AT commands listed in
+                section 2.1.7.
+            BcmGnssBus.sys 
+                - Removed the eject pop-up during installation.
+                - Fixed a WHCK failure.
+            BcmGnssLocationSensor.dll 
+                - If the client report interval is one minute or longer, stop 
+                the GNSS engine and ASIC to save power.
+                - Fixed a heap allocation error.
+                - Fixed an error due to unpaired idle states.
+            BcmGnssLocationSensor.inf - resolved .inf check issue
+            
+2012-05-24  BcmGnssLocationSensor.dll - "Broadcom Location" renamed to "GNSS" 
+                in radio manager friendly name. It can be customized by 
+                HKLM\SYSTEM\CurrentControlSet\Control\RadioManagement\Misc\BcmGnssRadioManager 
+                    FriendlyName REG_SZ
+            BcmGnssLocationSensor.inf - resolved .inf check issues
+            BcmGnssBus.sys - removed SERIAL_EV_RXCHAR and SERIAL_EV_TXEMPTY 
+            BcmGnss.dll - upgraded to version 4 of engine
+            BcmGnssConfig.xml 
+                - program data such as log files default to 
+                %ProgramData%\Broadcom\Location
+                – added PsfRecoverJobsUponBadTime="true" if GPS time is corrupt.
+
+2012-05-06  Updated timeout to ensure glgps_main thread gracefully terminate.
+            Disabled CollectEphemerisPeriodMinute as it might cause assert.
+            BcmGnssLocationSensor.inf formatted in unicode UTF-16.
+            Support power management per specification.
+            Replaced SENSOR_STATE_NO_DATA with SENSOR_STATE_NOT_AVAILABLE.
+            All .inf files are UTF-16 Unicode.
+            Fixed a race condition in terminating GlGpsDllThread.
+            Fixed an initialization path that incorrectly lead to I2C.
+            Only set SENSOR_STATE_NOT_AVAILABLE when radio is off.
+            Fixed a build script issue that was deleting too many files.
+            Fixed thread synchronization issues. 
+            Support power management per new specification and removed client
+                subscription count as position request criteria.
+            Adjusted timeout in BcmGnssBus.sys to accommodate lower level UART
+                Driver holding on to read requests for too long and causing 
+                BcmGnss.dll to terminate.
+            Replaced __debugbreak with RaiseException for cases where BcmGnss
+                can no longer continue position computation. This will cause
+                the thread terminate, and restarted without triggering the 
+                kernel debugger.
+            Signed binary files with SHA256 and cross certificate.
+            Fixed a breakpoint while Application Verifier is enabled.
+            Fixed BcmGnss.dll to properly handle UART driver returning
+                ERROR_OPERATION_ABORTED
+            Adjusted the timeout of missed fix from 2 seconds to 3 second to
+                accommodate OS time resolution.
+
+2012-04-04  Updated this file.
+            BcmGnssConfig.xml
+                LbsEnable="false"
+                Hot_Starts=200
+                
+2012-04-03  Updated power management support (not tested).
+            Fixed a crash due to dereferencing wrong pointer.
+            All .inf files are Unicode and cleaned up.
+            BcmGnss_StripPrivate.pdb for BcmGnss.dll included.
+            Disable LBS as it would cause a crash - investigating.
+            Updated signtool version 6.2.8302.0.
+            Updated Windows_Location_Sensor.pdf.
+            Fixed a regression on log disable.           
+            Fixed a leap year bug.
+            Fixed reboot pop-up at the end of install/uninstall.
+                See section 3.5 above.
+
+2012-03-26  Added ACPI\BCM4751 in BcmGnssBus if ASL fails to build ACPI\BCMGNSS.
+            Updated CollectEphemerisPeriodMinute="60" in BcmGnssConfig.xml
+            Updated sensor state transition per guideline on 2012-03-20.
+
+2012-03-14  Serial error free on x86 and ARM platforms
+            Added x64 missing DLL during build process
+            Added support for location report interval
+            Added support for reporting appropriate device state transitions.
+            Added more sensor data fields supported by GPS engine.
+            Sensor device is no longer root enumerated. It's now installed on 
+                top of the child (Sensors\BcmGnssLocationSensor) created by 
+                BcmGnssBus.
+           
+2012-02-22  Updated new LTO evaluation licence key brcmdev which will expire in
+            another 6 months from today
+           
+2012-02-10  All drivers are digitally signed
+
+2012-02-06  Added support for 64-bit OS
+
+2012-02-01  Resolved permission issue of failing to open ACPI UART from sensor
+            Validated Radio Manager 
+
+2012-01-21  Initial Release
+
+================================= End of File ==================================

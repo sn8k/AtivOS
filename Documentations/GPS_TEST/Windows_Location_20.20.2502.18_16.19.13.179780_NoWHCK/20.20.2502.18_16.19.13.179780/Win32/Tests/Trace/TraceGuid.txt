@@ -1,0 +1,6 @@
+# BcmGnssLocationSensor.dll
+124B6454-5F0E-40F9-94A5-05E7A8268991
+# BcmGnssBus.sys
+a6bf2da4-bca0-4901-81f2-6fbd92ad2d13
+# BcmGnssAtRil.dll
+E6BBA93D-0511-42A6-8005-856ACC6DE521

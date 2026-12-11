@@ -1,0 +1,269 @@
+Microsoft Windows_Location GLL GNSS SOFTWARE RELEASE FORM
+**********************************************************************
+
+
+CONTENTS
+**********************************************************************
+
+     1. NAME & DESCRIPTION
+     2. TARGET PRODUCTS
+     3. RELEASE HISTORY
+
+
+1. NAME and DESCRIPTION
+**********************************************************************
+
+    - Release name: Microsoft_Windows_Location
+    - GLL version: 19.13.179780
+    - Toolchain: Windows SDK/WDK
+
+2. TARGET PRODUCTS
+**********************************************************************
+
+    Microsoft Windows_Location
+
+
+3. RELEASE HISTORY
+**********************************************************************
+
+
+    -------------------------------------
+    19.13.179780
+    -------------------------------------
+
+    - Improved:
+
+      Measurement:
+        o Reduced First Fix outliers by reducing bad Time Sync.
+        o Improved consistency of MSA (e.g. TIS) low level sensitivity tests yield.
+        o Increased robustness to rare bad clock estimates in Far Start.
+        o Reduce occurrence of, and increase robustness to, false acquisition in low signal environment.
+        o Further improved robustness to bad measurements.
+        o Improved detection of bad Doppler measurements.
+        o Improved the frequency reported for weak signals with high dynamics.
+        o Added robustness to remove measurements from bad GLONASS orbit data that are not declared unhealthy.
+        o Improved 3GPP Sensitivity Margin from -8dB to -10dB when using 300ppb uncertainty plan.
+      Navigation:
+        o Improved first fix algorithm (more robust to bad satellite geometry).
+        o Improved first fix accuracy in good signal condition assisted cold/hot starts.
+        o Improved accuracy of first position seen on the exit of pedestrian tunnels.
+        o Reduced outliers in pedestrian tunnel exit situations by better detection of bad measurements within the tunnel.
+        o Additional filtering of SVs measurements to prevent position jumps at tunnel entrance.
+        o Reduce the likelihood of large position errors while walking.
+        o Improved GLONASS availability by reverting to using GLONASS LTO more quickly when GLONASS Nav data expire.
+        o Added robustness for the case where the assistance server provides ephemerids that are already expired.
+
+      HULA:
+        o Made HULA more robust to intermittent loss of Sensor data: Be less strict in disabling HULA when sensor data gap are not too large or too frequent.
+      Factory Test:
+        o Support CNTIN in CW test.
+        o Reduced duration of CW Factory test by about 1 sec.
+        o Improved Single Channel Factory test signal measurement accuracy/repeatability for GL_FACT_TEST_ONCE mode.
+        o Single Channel factory test: report WER separately for GPS and GLONASS (used to be combined).
+      Geofence:
+        o Geofence support for Android 4.3.
+      SUPL:
+        o Added support for E911 over SUPL 2.0.
+        o A few SUPL 2.0 improvements, in particular LPP improvements.
+
+    - Corrected:
+
+      Measurement:
+        o Fixed large position error due to bad leap second decoding.
+        o Allowed entering PMM when using GPS-only constellation (such as simulator scenarios).
+      Navigation:
+        o Fixed potential position loss due to bad GLONASS time handling.
+        o Fixed regression in Far Start performance.
+      Geofence:
+        o Do not switch to normal mode when Geofence Nav model expires to avoid switching back to high power when deep Indoors for a long time.
+      Factory Test:
+        o Fixed potential buffer overflow in Single Channel Factory test NMEA output (PGLOR,FTS).
+        o Fixed Continuous CW Factory Test:
+            Operational for more than 90sec.
+            Doesn't report last valid CN0 when losing signal, report no signal instead.
+      NMEA output:
+        o Fixed PGLOR,RID, reporting (was wrongly reporting 4753 instead of 47521).
+
+    -------------------------------------
+    19.12.172889
+    -------------------------------------
+
+   - Improved:
+        o Remove potential for inaccurate first fixes under unusual satellite geometry
+
+    - Corrected:
+        o Fixed bug where low sensitivity mode was sometimes not engaged.
+        o Fixed potential long TTFF when the assistance time was provided in UTC time format.
+        o Allow entering PMM when using GPS-only constellation (such as simulator scenarios).
+        o Corrected CW test reporting to report the proper antenna level signal
+          (V19.11 was over reporting by 1.5dB earlier and v19.12 NMEA was correct
+          but the API CN0 reported was 4dB down from v19.11 and therefore 2.5dB down from v19.12 NMEA output).
+        o Fixed issue in CW continuous test where the last valid signal was reported instead of no signal
+          when losing track of the CW signal.
+
+
+    -------------------------------------
+    19.12.170673
+    -------------------------------------
+
+    - Corrected:
+        o Fixed potential buffer overflow in Single Channel Factory test NMEA output (PGLOR,FTS).
+        o Fixed SUPL-Set Initiated-Positioning Method 2 where SUPL ARP sometimes called glsupl_SetPosition twice,
+          resulting in an error. Now SUPL will ignore second call.
+          
+    -------------------------------------
+    19.12.170012
+    -------------------------------------
+
+   - Improved:
+        o Improvements for position availability in urban canyons.
+        o Improved position accuracy at pedestrian tunnel exits.
+        o More robust handling of GLONASS health info from NVRAM.
+        o Improved PMM driving behavior through tunnels (reduced risk of outliers).
+        o Improved yield in TIS sensitivity tests when TOW-assist bits are not provided.
+        o Support combined GPS + GLONASS CW test.
+        o Added number of Malformed Packets to PGLOR,SIO NMEA sentence.
+
+    - Corrected:
+        o Corrected HDOP reporting during propagation.
+        o Do not start PMM until we have valid almanacs to ensure proper transition to and from PMM.
+        o Changed format of PGLOR,FTS to output 4752 AGC properly.
+        o (HULA) prevent bad GNSS speed from corrupting hula position in high multipath environment.
+        o Location info from SUPL Server applied to FixStatus.
+        o Fix SPA issues: 1) SPA wasn't ending, 2) AGC wasn't output properly in PGLOR,SPA
+        o Fix potential buffer overflow in Single Channel Factory test NMEA output (PGLOR,FTS).
+
+    -------------------------------------
+    19.12.168465
+    -------------------------------------
+
+    - New Features:
+        Added Geofence feature: WARNING: this feature only works with 47521 chip but uses the same GLL, the only difference is the config file where the 47521 RF type should be used.
+        Support LPP in SUPL2.0.
+        Significantly reduced RAM usage of the GLL.
+    - Measurements Improvements:
+        Low Signal Tracking Improvements.
+        Improve GLONASS tracking sensitivity.
+        Improve number and quality of measurements provided for MSA/UEA requests, in particular for continuous TIS tests.
+        Improve robustness to bad ephemeris decoding (especially for GLONASS).
+    - Navigation Improvements:
+        Reduce potential for poor accuracy first fixes when only Glonass SVs are used.
+        Improve further first fix TTFF and accuracy when in standalone cold/warm starts.
+        Improve First Fix TTFF for weak signal environments.
+        Improve accuracy of subsequent fixes in open-sky environments.
+        Improve Far Start performance (mainly TTFF, but also sensitivity when not actually far).
+    - Single Channel Factory Test / CW test:
+        Added support for continuous CW test (until now only FACT_ONCE was supported, doing a single search and reporting the result of that search)
+        Fix wrong high signal reporting in GPS-L1 CW test when parts are removed from the RF path.
+        In $PGLOR,FTS NMEA sentence, modify the reporting format of the AGC to support 4752 AGC structure (different from 47511).
+    - NMEA Output:
+        Added "Malformed Packets" to $PGLOR,SIO NMEA sentence for better serial link debugging.
+
+  
+    -------------------------------------
+    19.11.167449
+    -------------------------------------
+
+    - Bug fix for potential long TTFF when external location is used in the first fix.
+    - Repeatitive MSA (such as TIS): Fixed measurement smoothing bug that resulted occasionally in large position errors.
+    - Updated Hard coded almanacs
+
+    -------------------------------------
+    19.11.164763
+    -------------------------------------
+
+    - Single Channel Factory test:
+        Further improved reliability of the CN0 reporting in GL_FACT_TEST_ONCE mode.
+        Fix issue with GLONASS acquisition when TCXO initial offset is large.
+    - Suppress spurious bytes that were output by the ASIC after entering the Standby mode 
+      but before bringing the power line down.
+    - Improve TMO deep Indoor Test.
+    - Fix rare assert
+
+    -------------------------------------
+    19.11.161031
+    -------------------------------------
+
+    - Single Channel Factory test:
+        Fix Single Channel Factory test reporting of GLONASS CN0 that was occasionally 3-4dB too low.
+        In GL_FACT_TEST_ONCE mode:
+            Make sure only one PGLOR,FIX message is issued and only when the test is complete for single channel for WER/CN0/FRQ test.
+            Fill FTS message only once at the end of the test for FRQ.
+    - Changed name convention for configuration parameters (from "old_name" to "NewName").
+    - Fix assert in case of watchdog timer during CNTIN.
+    - Fix rare assert due to flow control issue during initialization when host can't keep up with ASIC serial flow.
+
+    
+    
+    -------------------------------------
+    19.11.156718
+    -------------------------------------
+
+    - No more support for 4752 B1 ASIC (will assert) 
+
+    - Acquisition/Tracking:
+        Improve Far Start performance, e.g. make Far Start logic parallel to regular search instead of sequential.
+        Improved Low signal strength tracking sensitivity.
+        Improved Doppler integrity, i.e. improve detection and tagging of bad Doppler measurements.
+
+    - Measurement Manager
+        Improved Bit alignment measurement robustness.
+        Improved GLONASS Bit decoding.
+        Made Time Manager more robust to bad time decoding.
+
+    - Navigation:
+        Improved first fix performance:
+            Improved accuracy and TTFF, in particular for Standalone Cold and Warm Starts.
+            Improved first Fix velocity estimation.
+            Improved Accuracy when using Glonass SVs.
+        Added QZSS LTO support.
+        Improved city drive performance.
+        Improved recovery mechanism for bad assisted or broadcast ephemeris.
+
+    - Request Manager:
+        Support GLONASS assistance for MSB and MSA and measurement reporting in MSA.
+        Enable burst mode on 4752 with same xml command as earlier chips (needed separate command until now).
+        Support for PMMPercent (duty cycle) XML Settings for sardine. Supported duty cycles are only 50% and 70% at this point.
+
+    - LTO:
+        Support improved LTO (version V3) with better orbit predictions and accuracy.
+
+    - HULA:
+        Improved HULA performance in deep urban areas.
+        Improved Gyro data integrity and usage: better monitoring of gyro noise and better decision making on using gyro data or not.
+        Improved Heading quality.
+
+    - Supports A-GLONASS feature in SUPL 2.0.
+
+
+
+    -------------------------------------
+    19.10.148450
+	-------------------------------------
+    
+    - Acquisition:
+        Improve TTFF with assisted weak signal acquisition.
+        Improve multipath detection.
+
+    - Measurement Manager
+        Improved GLONASS time integrity to prevent bad time decoding from being used.
+        Improved Bit Sync integrity (better detection of bad bit sync).
+        Fix occasional Position gap due to bad time management.
+        Improved CrossCorrelation detection.
+
+    - Request Manager:
+        Improves Low signal Single Shot yield at timeout.
+        Support MSA with A-GLONASS.
+
+    - Navigation:
+        Improvement to first fix TTFF and accuracy and subsequent fix accuracy.
+        Incremental improvement for first fix accuracy on tunnel exits.
+        Use rough clock estimate from First Fix when appropriate.
+        Additional protection against bad data decoding.
+
+    - HULA:
+        Improve rejection of multipath tracks, as opposed to good GNSS track.
+
+    - NMEA Output
+        In GSV, change invalid el,az from ",01,000," to ",,,".
+

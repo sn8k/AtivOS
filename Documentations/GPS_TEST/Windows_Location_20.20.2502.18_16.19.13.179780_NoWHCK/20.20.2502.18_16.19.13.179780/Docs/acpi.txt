@@ -1,0 +1,64 @@
+===============================================================================
+Populate the ACPI table with the following in the BIOS (or firmware). 
+The actual syntax and pin mapping is platform dependent.
+-------------------------------------------------------------------------------
+// Recommended name that complies with the Microsoft naming convention.
+Driver name: ACPI\BCM4752
+
+Device (GPS0)
+{
+   Name (_HID, "BCM4752")  // _HID: Hardware ID
+   Name (_HRV, 0x0)  // _HRV: Hardware Revision
+   Name (_STR, Unicode ("Broadcom GNSS 4752"))  // _STR: Description String
+   Method (_CRS, 0, NotSerialized)  // _CRS: Current Resource Settings
+   {
+       Name (UBUF, ResourceTemplate ()
+       {
+            // Baudrate=1382400, Rx/TxBufSize=32, Parity=None,
+           UartSerialBus (0xxxxx, '', '', 0xxx, "", "", FlowControlHardware,
+               0x00xx, 0x00xx, "", 0x00xx, ResourceConsumer, ,
+               )
+               
+            // NSTANDBY, n_STANDBY pin
+            // Should be LOW by default when computer first boots
+           GpioIo (Exclusive, PullDown, 0x00xx, 0x00xx, IORestrictionNoneAndPreserve,
+               "", 0x00, ResourceConsumer, ,
+               )
+               {   // Pin list
+                   0x00xx
+               }
+       })
+       Return (UBUF)
+   }
+}
+-------------------------------------------------------------------------------
+// Recommended name that complies with the Microsoft naming convention.
+Driver name: ACPI\BCM4751 
+
+Device(GPSD)        // GPS
+{
+    Name(_HID, GPS_HID)
+    Name(_CRS, ResourceTemplate ()
+    {
+        // Baudrate=921600, Rx/TxBufSize=32, Parity=None,
+        UARTSerialBus(0xFC,,,, FlowControlHardware, 921600,32,32,,"\\_SB.UAR2") 
+
+        // nRESET or RST_N pin
+        // This configuration is optional, and may not exist on some GNSS ASIC
+        // Should be always HIGH even when computer is completely off
+        // Connect to battery if possible
+        GpioIo( Exclusive, PullUp, , , ,   "\\_SB.GPIO", ) {ACPI_GPIO_U3}     
+
+        // NSTANDBY, POWER_ON or REGPU pin
+        // Should be LOW by default when computer first boots
+        GpioIo( Exclusive, PullDown, , , , "\\_SB.GPIO", ) {ACPI_GPIO_U2}
+    }
+}
+-------------------------------------------------------------------------------
+Install the UART driver and GPIO driver for the above devices.
+Ensure that in "Device Manager" exists an unknown device with hardware ID
+"ACPI/BCM4751" or "ACPI/BCMGNSS" or "ACPI/BRCMGPS"
+-------------------------------------------------------------------------------
+WARNING: If you don't have the above, then prepare the target platform as such
+and try to install again.
+===============================================================================

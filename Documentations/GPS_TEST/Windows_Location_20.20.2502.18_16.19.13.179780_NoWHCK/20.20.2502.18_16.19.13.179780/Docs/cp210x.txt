@@ -1,0 +1,7 @@
+===============================================================================
+Ensure CP210x USB device is connected to computer
+Ensure CP210x driver from below is installed
+https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx
+-------------------------------------------------------------------------------
+WARNING: Don't "Press any key" unless you are really ready!
+===============================================================================

@@ -1,0 +1,45 @@
+===============================================================================
+DO NOT interrupt this process, as it will terminate in 30 seconds or less
+This script performs sanity check of the GNSS ASIC GPIO and serial interface
+=========================== GPIO Driver Validation ============================
+When this script finishes, ensure the following "detected!" token appears in 
+the file %ProgramData%\Broadcom\Location\gl-Bringup-YYYY-MM-DD-hhmmss-*.txt.
+Otherwise, debug the board and/or UART/GPIO driver.
+
+    ----------------------- Reliable GPIO Driver Indication -----------------------
+    2013/03/13 13:31:10.307 &003238I @^@ah14BBAQoA/gD9AAAFAAIw/A==
+    2013/03/13 13:31:10.307 $003238I 4752 B2 ASIC detected!
+    ----------------------- Reliable GPIO Driver Indication -----------------------
+
+If the ASIC is not what you have on the board, reinstall the driver using the
+matching batch file install_*.bat.
+
+=========================== UART Driver Validation ============================
+Ensure the following appears at the end of the log file, where
+Seq errors      = 0
+CRC errors      = 0
+Malformed Pckts = 0
+Serial Latency: 0ms<=x< 250ms:  100.0%
+
+Otherwise, debug the UART driver, especially hardware flow controls.
+    ------------------------Reliable UART Driver Indication------------------------
+    2013/03/13 13:31:15.127 $008057N Serial Tx:  63 packets Tx'd, 0 Seq errors, 0 CRC errors, Avg Rate=4103.4 bytes/sec
+    2013/03/13 13:31:15.127 $008057N Serial Rx:  312 packets Rx'd, 0 Seq errors, 0 CRC errors, 0 Malformed Pckts, Avg Rate=5386.9 bytes/sec
+    2013/03/13 13:31:15.127 $008057N     0ms<=x< 250ms:  100.0%
+    2013/03/13 13:31:15.127 $008057N   250ms<=x< 500ms:  0.0%
+    2013/03/13 13:31:15.127 $008057N   500ms<=x< 750ms:  0.0%
+    2013/03/13 13:31:15.127 $008057N   750ms<=x<1000ms:  0.0%
+    2013/03/13 13:31:15.127 $008057N  1000ms<=x<1250ms:  0.0%
+    2013/03/13 13:31:15.127 $008057N  1250ms<=x<1500ms:  0.0%
+    2013/03/13 13:31:15.127 $008057N  1500ms<=x<1750ms:  0.0%
+    2013/03/13 13:31:15.127 $008057N  1750ms<=x<2000ms:  0.0%
+    2013/03/13 13:31:15.127 $008057N  2000ms<=x:         0.0%
+    2013/03/13 13:31:15.127 $008057I PacketMgr:: 783 out of 4718, reliable 4093 out of 8000
+    2013/03/13 13:31:15.127 ~^~{fE)]dz!!!"T}
+    2013/03/13 13:31:15.127 ..\..\glct_evt_cbks.cpp GlctGlEngineOnStop 156
+    2013/03/13 13:31:15.127 glgps_hal_gpio.cpp GpsHalPlatfGpioCtrl 165: GPIO: setting POWERON pin to off
+    2013/03/13 13:31:15.127 Sleep(200). This ensures the host-interface is properly reset!
+    2013/03/13 13:31:15.339 glgps_hal_gpio.cpp GpsHalPlatfGpioGetState 135: GPIO: POWERON pin appears to be off. When in doubt, validate the HW pin with a voltmeter or scope!
+    ------------------------Reliable UART Driver Indication------------------------
+
+=========== Reminder: Ensure that the instructions above are followed ==========
